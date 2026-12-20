@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Login TikTok | Ofertas na Hora</title>
+<style>
+body{margin:0 auto;max-width:560px;padding:24px 18px;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#2b1408}
+h1{color:#c4180c;font-size:1.5rem}
+a{color:#c4180c;overflow-wrap:anywhere}
+.caixa{background:#fff5f3;border:1px solid #e8b9b3;border-radius:8px;padding:12px;font:14px/1.4 ui-monospace,Consolas,monospace;word-break:break-all;user-select:all}
+button{margin-top:12px;background:#c4180c;color:#fff;border:0;border-radius:8px;padding:10px 18px;font:inherit;cursor:pointer}
+.erro{color:#8a1007}
+.nota{font-size:.9rem;color:#6b5a52}
+</style>
+</head>
+<body>
+<h1>Login TikTok</h1>
+<div id="conteudo"><p>Carregando…</p></div>
+<p><a href="index.html">Voltar</a></p>
+
+<script>
+// Só lê a URL e mostra na tela. Nada é enviado a nenhum servidor e não há script externo.
+(function () {
+  var p = new URLSearchParams(location.search);
+  var code = p.get("code"), erro = p.get("error"), desc = p.get("error_description");
+  var el = document.getElementById("conteudo");
+  el.textContent = "";
+
+  function add(tag, texto, classe) {
+    var n = document.createElement(tag);
+    n.textContent = texto;
+    if (classe) n.className = classe;
+    el.appendChild(n);
+    return n;
+  }
+
+  if (erro) {
+    add("h2", "Não foi possível autorizar", "erro");
+    add("p", "Erro: " + erro, "erro");
+    if (desc) add("p", desc);
+    add("p", "Feche esta página e rode o comando de autorização no computador de novo.", "nota");
+  } else if (code) {
+    add("h2", "Autorização recebida");
+    var caixa = add("div", code, "caixa");
+    var botao = add("button", "Copiar código");
+    botao.type = "button";
+    botao.addEventListener("click", function () {
+      var fim = function (ok) { botao.textContent = ok ? "Copiado!" : "Selecione o código e copie"; };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(function () { fim(true); }, function () { fim(false); });
+      } else {
+        var r = document.createRange(); r.selectNodeContents(caixa);
+        var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+        try { fim(document.execCommand("copy")); } catch (e) { fim(false); }
+      }
+    });
+    add("p", "Cole este código no terminal do computador. Ele vale por poucos minutos.", "nota");
+  } else {
+    add("p", "Nenhum código de autorização nesta página. Ela só é usada no retorno do login do TikTok.");
+  }
+})();
+</script>
+</body>
+</html>
