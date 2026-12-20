@@ -1,0 +1,34 @@
+{
+  "beleza_juliette": {
+    "titulo": "Escova Secadora By Juliette 3 em 1 Mondial Bivolt",
+    "foto": "img/produtos/beleza_juliette.webp",
+    "preco_de": 299.9,
+    "preco_por": 134.1,
+    "link": "https://meli.la/22MhptX",
+    "conferido_em": "2026-12-20"
+  },
+  "beleza_revlon": {
+    "titulo": "Revlon Uniq One Tratamento 10 em 1 Leave-in 150ml",
+    "foto": "img/produtos/beleza_revlon.webp",
+    "preco_de": 127.09,
+    "preco_por": 59.06,
+    "link": "https://meli.la/2W7yKEQ",
+    "conferido_em": "2026-12-20"
+  },
+  "beleza_principia": {
+    "titulo": "Kit Principia Primeira Rotina Skincare com Protetor FPS 60",
+    "foto": "img/produtos/beleza_principia.webp",
+    "preco_de": 162.0,
+    "preco_por": 85.0,
+    "link": "https://meli.la/1i546Yn",
+    "conferido_em": "2026-12-20"
+  },
+  "casa_grill": {
+    "titulo": "Grill e Sanduicheira Philco Maxx Clean 1000W",
+    "foto": "img/produtos/casa_grill.jpg",
+    "preco_de": 179.99,
+    "preco_por": 99.9,
+    "link": "https://meli.la/2UqUWGC",
+    "conferido_em": "2026-12-20"
+  }
+}
