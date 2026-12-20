@@ -55,7 +55,8 @@ footer a{color:#777}
   <p class="lbl" id="lbl">Exemplos de ofertas do canal</p>
 
   <main class="main">
-    <a class="btn-tg" id="abrir-telegram" href="https://t.me/+KH7x8DzSL1U1NzMx"><svg viewBox="0 0 24 24" width="24" height="24" fill="#fff" aria-hidden="true"><path d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.33c-.27.27-.5.5-1.02.5l.36-5.12 9.32-8.42c.4-.36-.09-.56-.63-.2L5.83 13.3.87 11.75c-1.08-.34-1.1-1.08.22-1.6L20.5 2.68c.9-.33 1.68.2 1.4 1.62z"/></svg>Abrir no Telegram</a>
+    <a class="btn-tg" id="abrir-telegram" href="tg://resolve?domain=ofertasnahora"><svg viewBox="0 0 24 24" width="24" height="24" fill="#fff" aria-hidden="true"><path d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.33c-.27.27-.5.5-1.02.5l.36-5.12 9.32-8.42c.4-.36-.09-.56-.63-.2L5.83 13.3.87 11.75c-1.08-.34-1.1-1.08.22-1.6L20.5 2.68c.9-.33 1.68.2 1.4 1.62z"/></svg>Abrir no Telegram</a>
+    <a class="app-link" id="abrir-web" href="https://web.telegram.org/k/#@ofertasnahora">Não tem o app? Abrir no Telegram Web</a>
     <a class="btn-tg btn-chrome" id="abrir-chrome" href="intent://ofertasnahora.github.io/#Intent;scheme=https;package=com.android.chrome;end" hidden>Abrir no Chrome</a>
     <p class="free">Grátis • sem conversa, só ofertas • saia quando quiser</p>
     <a class="app-link" id="abrir-app" href="tg://join?invite=KH7x8DzSL1U1NzMx">Abrir direto no app</a>
@@ -149,9 +150,10 @@ const APP_ANDROID = "intent://resolve?domain=ofertasnahora#Intent;scheme=tg;pack
   "S.browser_fallback_url=https%3A%2F%2Ft.me%2Fofertasnahora;end";
 function ajustarAndroid(userAgent, busca) {
   if (!/Android/.test(userAgent)) return;
-  // o t.me trava no navegador interno: no Android o botão azul já vai direto ao app, e o link pequeno sobra
+  // no Android o botão azul vai ao app pelo intent (com t.me só de reserva), e os links pequenos somem
   document.getElementById("abrir-telegram").href = APP_ANDROID;
   document.getElementById("abrir-app").hidden = true;
+  document.getElementById("abrir-web").hidden = true;
   if (!/Instagram|FBAN|FBAV|FB_IAB|FBIOS/.test(userAgent)) return;
   const chrome = document.getElementById("abrir-chrome");
   // leva os utm_ junto, para o cadastro feito no Chrome continuar com a origem do anúncio
