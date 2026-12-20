@@ -85,7 +85,7 @@ footer a{color:#777}
 </div>
 
 <script>
-// Chave anon (pública) do Supabase: só consegue INSERIR na lista de espera. NUNCA colocar a service_role aqui.
+// Chave anon (pública) do Supabase: só consegue INSERIR na lista de espera e nos eventos da página. NUNCA colocar a service_role aqui.
 const SUPABASE_URL = "https://qxovxxpswsvfpgbocyxc.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_MNt4Uh2InWv7PsDEYEQm4w_bMNx5EPl";
 const CONVITE = "KH7x8DzSL1U1NzMx";
@@ -108,6 +108,47 @@ function origemDaUrl(busca) {
 
 function dentroDoApp(userAgent) { return /FBAN|FBAV|Instagram/.test(userAgent); }
 
+function plataformaDe(userAgent) {
+  if (/Android/.test(userAgent)) return "android";
+  return /iPhone|iPad|iPod/.test(userAgent) ? "iphone" : "pc";
+}
+
+function navegadorDe(userAgent) {
+  if (/FBAN|FBAV/.test(userAgent)) return "facebook";
+  if (/Instagram/.test(userAgent)) return "instagram";
+  // outros navegadores e WebViews também dizem "Chrome" ou "Safari"
+  if (/Edg|OPR|SamsungBrowser|; wv\)/.test(userAgent)) return "outro";
+  if (/Chrome\/|CriOS\//.test(userAgent)) return "chrome";
+  return /Version\/.*Safari\//.test(userAgent) && !/Android/.test(userAgent) ? "safari" : "outro";
+}
+
+// Contagem anônima do funil: sem identificador, IP ou userAgent. keepalive deixa o envio terminar
+// mesmo que a página saia; ninguém espera a resposta, e uma falha nunca atrapalha o clique.
+function registrar(evento) {
+  try {
+    const p = new URLSearchParams(location.search);
+    const utm = (nome) => (p.get(nome) || "").slice(0, 120) || null;
+    fetch(SUPABASE_URL + "/rest/v1/eventos_pagina", {
+      method: "POST",
+      headers: cabecalhosSupabase(),
+      keepalive: true,
+      body: JSON.stringify({
+        evento: evento,
+        utm_campaign: utm("utm_campaign"),
+        utm_content: utm("utm_content"),
+        plataforma: plataformaDe(navigator.userAgent),
+        navegador: navegadorDe(navigator.userAgent),
+      }),
+    }).catch(() => {});
+  } catch (e) {}
+}
+
+function cabecalhosSupabase() {
+  const cabecalhos = { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json", Prefer: "return=minimal" };
+  if (SUPABASE_ANON_KEY.startsWith("eyJ")) cabecalhos.Authorization = "Bearer " + SUPABASE_ANON_KEY;
+  return cabecalhos;
+}
+
 async function enviar(evento) {
   evento.preventDefault();
   const retorno = document.getElementById("retorno");
@@ -120,12 +161,10 @@ async function enviar(evento) {
 
   botao.disabled = true;
   dizer("Enviando…", "");
-  const cabecalhos = { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json", Prefer: "return=minimal" };
-  if (SUPABASE_ANON_KEY.startsWith("eyJ")) cabecalhos.Authorization = "Bearer " + SUPABASE_ANON_KEY;
   try {
     const resposta = await fetch(SUPABASE_URL + "/rest/v1/interessados_whatsapp", {
       method: "POST",
-      headers: cabecalhos,
+      headers: cabecalhosSupabase(),
       body: JSON.stringify({
         nome: document.getElementById("nome").value.trim().slice(0, 80) || null,
         whatsapp: whatsapp,
@@ -136,6 +175,7 @@ async function enviar(evento) {
     });
     // 409 = número já cadastrado: mesma mensagem de sucesso
     if (!resposta.ok && resposta.status !== 409) throw new Error(resposta.status);
+    registrar("form_whatsapp");
     document.getElementById("form").reset();
     dizer("Pronto! Vamos te avisar quando o canal do WhatsApp abrir.", "ok");
   } catch (e) {
@@ -186,6 +226,11 @@ async function mostrarOfertas() {
   }
 }
 
+registrar("visita");
+for (const [id, nome] of [["abrir-telegram", "clique_telegram"], ["abrir-web", "clique_web"],
+    ["abrir-chrome", "clique_chrome"], ["abrir-app", "clique_app_direto"]]) {
+  document.getElementById(id).addEventListener("click", () => registrar(nome));
+}
 mostrarOfertas();
 ajustarAndroid(navigator.userAgent, location.search);
 document.getElementById("form").addEventListener("submit", enviar);
