@@ -3,51 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas na Hora: grupo de ofertas no WhatsApp, até 60% OFF</title>
-<meta name="description" content="Entre grátis no nosso grupo do WhatsApp e receba as melhores ofertas todo dia. Só os admins postam.">
+<title>Ofertas na Hora: ofertas e cupons todo dia, grátis</title>
+<meta name="description" content="Entre grátis no grupo de ofertas do WhatsApp ou no canal do Telegram e receba as melhores ofertas todo dia. Só os admins postam.">
 <meta name="theme-color" content="#e8380d">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f1ee;color:#1d1d1f}
-.pagina{max-width:480px;margin:0 auto}
-.hero{background:linear-gradient(180deg,#ff7020 0%,#e22c26 100%);color:#fff;text-align:center;padding:22px 20px 34px;border-radius:0 0 28px 28px}
-.hero .logo{width:76px;height:76px;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-.hero h1{font-size:28px;line-height:1.15;margin:14px 0 8px;font-weight:800}
-.hero h1 .dest{color:#ffde28}
-.hero p{font-size:16px;opacity:.95}
-.ofertas{display:flex;gap:10px;margin:-22px 14px 0}
-.of{flex:1;min-width:0;background:#fff;border-radius:16px;padding:10px 8px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.12)}
-.of .foto{width:100%;height:78px;object-fit:contain}
-.of .off{display:inline-block;background:#e22c26;color:#fff;font-weight:800;font-size:12px;border-radius:20px;padding:2px 8px;margin-top:4px}
-.of .antes{display:block;color:#8a8a8a;font-size:12px;margin-top:4px;text-decoration:line-through}
-.of .agora{display:block;color:#e22c26;font-size:16px;font-weight:800}
-.produto{margin:-22px 14px 0;background:#fff;border-radius:20px;padding:14px 14px 18px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.12)}
-.produto .foto{width:100%;height:210px;object-fit:contain;display:block}
-.produto h2{font-size:16px;line-height:1.3;margin:10px 0 6px;font-weight:700}
-.produto .off{display:inline-block;background:#e22c26;color:#fff;font-weight:800;font-size:14px;border-radius:20px;padding:3px 12px}
-.produto .antes{display:block;color:#8a8a8a;font-size:15px;margin-top:8px}
-.produto .agora{display:block;color:#e22c26;font-size:32px;font-weight:800;line-height:1.1}
-.btn-oferta{display:block;margin-top:14px;background:#e85d04;color:#fff;font-size:20px;font-weight:800;padding:16px;border-radius:16px;text-decoration:none;box-shadow:0 6px 16px rgba(232,93,4,.4)}
-.vencida{display:block;font-size:12px;font-weight:700;color:#777;background:#eee;border-radius:20px;padding:3px 10px;margin:6px auto 0;width:max-content;max-width:100%}
-.produto .vencida{font-size:14px;padding:4px 12px}
-.aviso-vencida{font-size:15px;font-weight:600;color:#333;line-height:1.35;margin:12px 0 0}
-.aviso-vencida.curto{font-size:13px;text-align:center;margin:10px 14px 0}
-.btn-grupo{display:block;width:100%;margin-top:14px;border:0;cursor:pointer;font-family:inherit;background:#17a34a;color:#fff;font-size:20px;font-weight:800;padding:16px;border-radius:16px;box-shadow:0 6px 16px rgba(23,163,74,.4)}
+.pagina{max-width:480px;margin:0 auto;padding-bottom:6px}
+.topo{background:linear-gradient(180deg,#ff7020 0%,#e22c26 100%);color:#fff;text-align:center;padding:22px 18px 26px;border-radius:0 0 28px 28px}
+.topo .logo{width:84px;height:84px;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.topo h1{font-size:26px;line-height:1.15;margin:12px 0 14px;font-weight:800}
+.aviso{background:rgba(255,255,255,.95);color:#7a1a00;border-radius:14px;padding:10px 12px;font-size:13px;font-weight:600;line-height:1.35}
+.botoes{padding:18px 16px 0}
+.pilula{display:flex;align-items:center;width:100%;height:60px;padding:0 16px;border-radius:999px;color:#fff;font-size:17px;font-weight:800;text-decoration:none;margin-top:12px}
+.pilula:first-child{margin-top:0}
+.pilula svg{flex:none;width:28px;height:28px}
+.pilula span{flex:1;text-align:center;padding:0 22px 0 6px;line-height:1.15;white-space:nowrap}
+.wpp{background:#17a34a;box-shadow:0 6px 16px rgba(23,163,74,.4)}
+.tg{background:#229ED9;box-shadow:0 6px 16px rgba(34,158,217,.4)}
+.mini{text-align:center;margin-top:8px}
+.mini a{display:inline-block;font-size:13px;color:#1a7fb0;margin:2px 8px}
+.free{text-align:center;font-size:13px;color:#555;margin-top:12px}
+section{margin-top:26px}
+section h2{font-size:19px;font-weight:800;padding:0 18px 10px}
+.vazio{margin:0 16px;background:#fff;border-radius:16px;padding:18px;text-align:center;font-size:15px;font-weight:600;color:#444;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.lista{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;padding:2px 16px 14px;-webkit-overflow-scrolling:touch}
+.item{flex:0 0 220px;scroll-snap-align:start;background:#fff;border-radius:18px;padding:12px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.1);display:flex;flex-direction:column}
+.item .foto{width:100%;height:150px;object-fit:contain}
+.item h3{font-size:14px;line-height:1.3;font-weight:700;margin:8px 0 6px;min-height:36px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.off{display:inline-block;background:#e22c26;color:#fff;font-weight:800;font-size:13px;border-radius:20px;padding:2px 10px}
+.antes{display:block;color:#8a8a8a;font-size:13px;margin-top:6px;text-decoration:line-through}
+.agora{display:block;color:#e22c26;font-size:24px;font-weight:800;line-height:1.15}
+.ver{display:block;margin-top:auto;background:#e85d04;color:#fff;font-size:16px;font-weight:800;padding:12px;border-radius:14px;text-decoration:none}
+.item .agora{margin-bottom:10px}
+.destaque{margin:0 16px;background:#fff;border-radius:20px;padding:14px 14px 16px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.destaque .foto{width:100%;height:210px;object-fit:contain;display:block}
+.destaque h3{font-size:16px;line-height:1.3;margin:10px 0 6px;font-weight:700}
+.destaque .agora{font-size:30px}
+.destaque .ver{margin-top:12px;font-size:19px;padding:15px}
 .conferido{display:block;font-size:11px;color:#8a8a8a;margin-top:4px}
-.of{text-decoration:none;color:inherit}
-.convite{font-size:16px;font-weight:600;color:#333;margin:0 0 14px;line-height:1.35}
-.lbl{text-align:center;font-size:12px;color:#777;margin:8px 0 0}
-.main{padding:18px 18px 8px;text-align:center}
-.destaque{font-size:16px;font-weight:700;color:#1d1d1f;line-height:1.35;margin:0 0 14px}
-.btn-wpp{display:flex;align-items:center;justify-content:center;gap:12px;background:#17a34a;color:#fff;font-size:21px;font-weight:800;line-height:1.2;padding:20px 16px;border-radius:18px;text-decoration:none;box-shadow:0 8px 20px rgba(23,163,74,.45)}
-.btn-wpp svg{flex:none}
-.free{font-size:13px;color:#555;margin-top:10px}
-.alt{font-size:14px;color:#555;margin-top:22px}
-.alt a{color:#1a7fb0;font-weight:700}
-.alt.sozinho a{display:block;background:#229ED9;color:#fff;font-size:20px;padding:18px;border-radius:16px;text-decoration:none;box-shadow:0 6px 16px rgba(34,158,217,.4)}
-.app-link{display:inline-block;font-size:13px;color:#1a7fb0;margin:8px 8px 0}
-.fbtip{background:#fff7d6;border-bottom:1px solid #f1d36b;padding:8px 14px;font-size:12px;text-align:center;color:#4a3b00}
-footer{text-align:center;font-size:12px;color:#888;padding:6px 20px 26px;line-height:1.5}
+.cupom{margin:0 16px 12px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.cupom b{font-size:15px}
+.cupom p{font-size:13px;color:#555;margin:4px 0 10px}
+.cupom .codigo{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;font-weight:800;border:2px dashed #e85d04;color:#e85d04;border-radius:10px;padding:6px 12px;margin-bottom:10px;word-break:break-all}
+.cupom .acoes{display:flex;gap:8px}
+.cupom button,.cupom a{flex:1;text-align:center;font:inherit;font-size:15px;font-weight:800;padding:11px 8px;border-radius:12px;text-decoration:none;cursor:pointer}
+.cupom button{background:#e85d04;color:#fff;border:0}
+.cupom a{background:#fff;color:#e85d04;border:2px solid #e85d04}
+footer{text-align:center;font-size:12px;color:#888;padding:26px 20px 26px;line-height:1.5}
 footer a{color:#777}
 [hidden]{display:none!important}
 </style>
@@ -71,46 +74,49 @@ src="https://www.facebook.com/tr?id=1209300258323677&ev=PageView&noscript=1"
 </head>
 <body>
 <div class="pagina">
-  <p class="fbtip" id="aviso-app" hidden>Se o botão não abrir, toque nos 3 pontinhos e escolha Abrir no navegador</p>
-  <header class="hero">
-    <img class="logo" src="img/logo.png" alt="Ofertas na Hora" width="76" height="76">
-    <h1>Grupo de ofertas <span class="dest">grátis</span> no WhatsApp</h1>
-    <p>Até 60% OFF no Mercado Livre e AliExpress, todo dia</p>
+  <header class="topo">
+    <img class="logo" src="img/logo.png" alt="Ofertas na Hora" width="84" height="84">
+    <h1>Ofertas na Hora</h1>
+    <p class="aviso">🚨 Não conseguiu entrar? Toque nos 3 pontinhos no canto de cima e escolha Abrir no navegador</p>
   </header>
 
-  <section class="produto" id="produto" hidden>
-    <img class="foto" id="produto-foto" alt="" width="400" height="210">
-    <h2 id="produto-titulo"></h2>
-    <span class="off" id="produto-off"></span>
-    <span class="antes" id="produto-antes"></span>
-    <span class="agora" id="produto-agora"></span>
-    <small class="conferido" id="produto-conferido" hidden></small>
-    <a class="btn-oferta" id="ver-oferta" href="#" target="_blank" rel="noopener sponsored">Ver oferta</a>
-    <span class="vencida" id="produto-vencida" hidden>Oferta disponível anteriormente</span>
-    <p class="aviso-vencida" id="produto-aviso" hidden>Ofertas assim duram poucas horas. Entre no grupo para não perder as próximas.</p>
-    <button class="btn-grupo" id="produto-grupo" type="button" hidden>Entrar no grupo</button>
-  </section>
-
-  <div class="ofertas" id="ofertas"></div>
-  <div id="ofertas-vencidas" hidden>
-    <p class="aviso-vencida curto">Ofertas assim duram poucas horas. Entre no grupo para não perder as próximas.</p>
-    <div style="margin:0 14px"><button class="btn-grupo" id="ofertas-grupo" type="button">Entrar no grupo</button></div>
-  </div>
-  <p class="lbl" id="lbl">Exemplos de ofertas do grupo</p>
-
-  <main class="main">
-    <p class="convite" id="convite" hidden>Essa e outras ofertas como ela todo dia, grátis, no nosso grupo do WhatsApp</p>
-    <p class="destaque">Só os admins postam: você recebe só as ofertas, sem conversa.</p>
-    <a class="btn-wpp" id="entrar-whatsapp" href="#" rel="noopener" hidden><svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.43 15.1L2 22l5.04-1.58A9.9 9.9 0 1 0 12.04 2zm5.8 14.05c-.25.7-1.43 1.34-1.98 1.39-.5.05-1.13.07-1.82-.15a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.45.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.09 1.31 2.39 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg><span>Entrar no grupo de ofertas do WhatsApp</span></a>
-    <p class="free">Grátis • saia quando quiser</p>
-    <p class="alt" id="alt-telegram">Prefere Telegram? <a id="abrir-telegram" href="tg://resolve?domain=ofertasnahora">Entre no canal</a></p>
-    <a class="app-link" id="abrir-web" href="https://web.telegram.org/k/#@ofertasnahora">Não tem o app? Abrir no Telegram Web</a>
-    <a class="app-link" id="abrir-chrome" href="intent://ofertasnahora.github.io/#Intent;scheme=https;package=com.android.chrome;end" hidden>Abrir no Chrome</a>
-    <a class="app-link" id="abrir-app" href="tg://join?invite=KH7x8DzSL1U1NzMx">Abrir direto no app</a>
+  <main class="botoes">
+    <a class="pilula wpp" id="entrar-whatsapp" href="#" rel="noopener" hidden><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.43 15.1L2 22l5.04-1.58A9.9 9.9 0 1 0 12.04 2zm5.8 14.05c-.25.7-1.43 1.34-1.98 1.39-.5.05-1.13.07-1.82-.15a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.45.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.09 1.31 2.39 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg><span>Grupo de ofertas no WhatsApp</span></a>
+    <a class="pilula tg" id="abrir-telegram" href="tg://resolve?domain=ofertasnahora"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.33c-.27.27-.5.5-1.02.5l.36-5.12 9.32-8.42c.4-.36-.09-.56-.63-.2L5.83 13.3.87 11.75c-1.08-.34-1.1-1.08.22-1.6L20.5 2.68c.9-.33 1.68.2 1.4 1.62z"/></svg><span>Canal de ofertas no Telegram</span></a>
+    <div class="mini">
+      <a id="abrir-web" href="https://web.telegram.org/k/#@ofertasnahora">Telegram Web</a>
+      <a id="abrir-app" href="tg://join?invite=KH7x8DzSL1U1NzMx">Abrir direto no app</a>
+      <a id="abrir-chrome" href="intent://ofertasnahora.github.io/#Intent;scheme=https;package=com.android.chrome;end" hidden>Abrir no Chrome</a>
+    </div>
+    <p class="free">Grátis • só os admins postam, sem conversa • saia quando quiser</p>
   </main>
 
+  <section id="sec-destaque" hidden>
+    <h2>Oferta em destaque</h2>
+    <div class="destaque">
+      <img class="foto" id="produto-foto" alt="" width="400" height="210">
+      <h3 id="produto-titulo"></h3>
+      <span class="off" id="produto-off"></span>
+      <span class="antes" id="produto-antes"></span>
+      <span class="agora" id="produto-agora"></span>
+      <small class="conferido" id="produto-conferido" hidden></small>
+      <a class="ver" id="ver-oferta" href="#" target="_blank" rel="noopener sponsored">Ver oferta</a>
+    </div>
+  </section>
+
+  <section id="sec-ofertas">
+    <h2>Ofertas do dia</h2>
+    <p class="vazio" id="ofertas-vazio" hidden>As ofertas de hoje saem primeiro no grupo 👆</p>
+    <div class="lista" id="ofertas" hidden></div>
+  </section>
+
+  <section id="sec-cupons" hidden>
+    <h2>Cupons</h2>
+    <div id="cupons"></div>
+  </section>
+
   <footer>
-    Links de afiliado: podemos receber comissão pelas compras, sem custo extra para você.<br>
+    Links de afiliado: podemos receber comissão, sem custo extra para você.<br>
     <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a>
   </footer>
 </div>
@@ -119,8 +125,6 @@ src="https://www.facebook.com/tr?id=1209300258323677&ev=PageView&noscript=1"
 // Chave anon (pública) do Supabase: só consegue INSERIR nos eventos da página (e na antiga lista de espera). NUNCA colocar a service_role aqui.
 const SUPABASE_URL = "https://qxovxxpswsvfpgbocyxc.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_MNt4Uh2InWv7PsDEYEQm4w_bMNx5EPl";
-
-function dentroDoApp(userAgent) { return /FBAN|FBAV|Instagram/.test(userAgent); }
 
 function plataformaDe(userAgent) {
   if (/Android/.test(userAgent)) return "android";
@@ -194,7 +198,6 @@ function ajustarAndroid(userAgent, busca) {
   chrome.hidden = false;
 }
 
-// utm_content da URL que existe em produtos.json -> card do produto; senão (ou se o arquivo falhar) a vitrine
 function formatarPreco(valor) {
   return "R$ " + Number(valor).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
@@ -209,23 +212,38 @@ function vencida(item, hoje) {
   return !/^\d{4}-\d{2}-\d{2}$/.test(v) || v < hoje;
 }
 
+async function lerJson(arquivo) {
+  const resposta = await fetch(arquivo, { cache: "no-cache" });
+  if (!resposta.ok) throw new Error(resposta.status);
+  return resposta.json();
+}
+
+function elemento(tag, classe, texto) {
+  const e = document.createElement(tag);
+  if (classe) e.className = classe;
+  if (texto !== undefined) e.textContent = texto;
+  return e;
+}
+
+// O link do grupo vem de grupo.json: quando o grupo enche, basta trocar o link lá.
+// Se o arquivo falhar ou o link não for de grupo do WhatsApp, o botão verde não aparece.
+async function carregarGrupo() {
+  try {
+    const link = String((await lerJson("grupo.json")).whatsapp || "");
+    if (!/^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+$/.test(link)) throw new Error("link inválido");
+    const botao = document.getElementById("entrar-whatsapp");
+    botao.href = link;
+    botao.hidden = false;
+  } catch (e) {}
+}
+
+// Card do produto da URL (utm_content em produtos.json): só aparece se estiver válido hoje.
 function mostrarProduto(p) {
-  const expirado = vencida(p, hojeSaoPaulo());
-  const por = Number(p.preco_por), de = Number(p.preco_de);
-  const link = String(p.link || "");
-  if (!expirado && (!(de > por && por > 0) || !link.startsWith("https://"))) return false;
-  if (expirado && !(p.titulo && p.foto)) return false;
+  const por = Number(p.preco_por), de = Number(p.preco_de), link = String(p.link || "");
+  if (vencida(p, hojeSaoPaulo()) || !(de > por && por > 0) || !link.startsWith("https://") || !p.titulo || !p.foto) return;
   const foto = document.getElementById("produto-foto");
   foto.src = p.foto; foto.alt = p.titulo;
   document.getElementById("produto-titulo").textContent = p.titulo;
-  if (expirado) {
-    for (const id of ["produto-off", "produto-antes", "produto-agora", "produto-conferido", "ver-oferta"]) document.getElementById(id).hidden = true;
-    for (const id of ["produto-vencida", "produto-aviso", "produto-grupo"]) document.getElementById(id).hidden = false;
-    document.getElementById("produto").hidden = false;
-    document.getElementById("convite").hidden = false;
-    document.getElementById("ofertas").hidden = document.getElementById("lbl").hidden = true;
-    return true;
-  }
   document.getElementById("produto-off").textContent = Math.round((1 - por / de) * 100) + "% OFF";
   document.getElementById("produto-antes").textContent = "de " + formatarPreco(de);
   document.getElementById("produto-agora").textContent = "por " + formatarPreco(por);
@@ -234,74 +252,84 @@ function mostrarProduto(p) {
   aviso.hidden = !conferido;
   if (conferido) aviso.textContent = "Preço conferido em " + conferido[3] + "/" + conferido[2] + ", pode mudar";
   document.getElementById("ver-oferta").href = link;
-  document.getElementById("produto").hidden = false;
-  document.getElementById("convite").hidden = false;
-  document.getElementById("ofertas").hidden = document.getElementById("lbl").hidden = true;
-  return true;
+  document.getElementById("sec-destaque").hidden = false;
 }
 
-async function produtoDaUrl(busca) {
+async function carregarProduto(busca) {
   const utm = new URLSearchParams(busca).get("utm_content");
-  if (!utm) return null;
+  if (!utm) return;
   try {
-    const resposta = await fetch("produtos.json", { cache: "no-cache" });
-    if (!resposta.ok) throw new Error(resposta.status);
-    const mapa = await resposta.json();
-    return Object.hasOwn(mapa, utm) ? mapa[utm] : null;
-  } catch (e) {
-    return null;
-  }
+    const mapa = await lerJson("produtos.json");
+    if (Object.hasOwn(mapa, utm)) mostrarProduto(mapa[utm]);
+  } catch (e) {}
 }
 
-// as 3 ofertas do topo (só vitrine, sem link). Se o arquivo falhar, o bloco some
-async function mostrarOfertas() {
-  const caixa = document.getElementById("ofertas");
+// Ofertas do dia: só as válidas hoje. Sem nenhuma (ou com o arquivo quebrado), a frase manda para o grupo.
+async function carregarOfertas() {
+  const lista = document.getElementById("ofertas"), vazio = document.getElementById("ofertas-vazio");
+  let validas = [];
   try {
-    const resposta = await fetch("ofertas.json", { cache: "no-cache" });
-    if (!resposta.ok) throw new Error(resposta.status);
     const hoje = hojeSaoPaulo();
-    for (const o of (await resposta.json()).slice(0, 3)) {
-      const expirado = vencida(o, hoje);
-      const card = document.createElement(!expirado && String(o.link).startsWith("https://") ? "a" : "div");
-      card.className = "of";
-      if (card.tagName === "A") { card.href = o.link; card.target = "_blank"; card.rel = "noopener sponsored"; }
-      const foto = document.createElement("img");
-      foto.className = "foto"; foto.src = o.imagem; foto.alt = o.titulo;
-      card.append(foto);
-      if (expirado) {
-        const etiqueta = document.createElement("span");
-        etiqueta.className = "vencida"; etiqueta.textContent = "Oferta disponível anteriormente";
-        card.append(etiqueta);
-        document.getElementById("ofertas-vencidas").hidden = false;
-        caixa.append(card);
-        continue;
-      }
-      for (const [classe, texto] of [["off", o.off + " OFF"], ["antes", "R$ " + o.antes], ["agora", "R$ " + o.agora]]) {
-        const linha = document.createElement("span");
-        linha.className = classe; linha.textContent = texto;
-        card.append(linha);
-      }
-      caixa.append(card);
-    }
-  } catch (e) {
-    caixa.hidden = document.getElementById("lbl").hidden = true;
+    validas = (await lerJson("ofertas.json")).filter((o) => !vencida(o, hoje) && String(o.link).startsWith("https://") && o.titulo && o.imagem);
+  } catch (e) {}
+  if (!validas.length) { vazio.hidden = false; return; }
+  for (const o of validas) {
+    const card = elemento("div", "item");
+    const foto = elemento("img", "foto"); foto.src = o.imagem; foto.alt = o.titulo; foto.loading = "lazy";
+    card.append(foto, elemento("h3", "", o.titulo), elemento("span", "off", o.off + " OFF"),
+      elemento("span", "antes", "R$ " + o.antes), elemento("span", "agora", "R$ " + o.agora));
+    const ver = elemento("a", "ver", "Ver oferta");
+    ver.href = o.link; ver.target = "_blank"; ver.rel = "noopener sponsored";
+    ver.addEventListener("click", () => registrar("clique_oferta", o.titulo));
+    card.append(ver);
+    lista.append(card);
   }
+  lista.hidden = false;
 }
 
-// O link do grupo vem de grupo.json: quando o grupo enche, basta trocar o link lá.
-// Se o arquivo falhar ou o link não for de grupo do WhatsApp, o botão não aparece e o Telegram vira a opção principal.
-async function carregarGrupo() {
-  const botao = document.getElementById("entrar-whatsapp");
+async function copiar(texto) {
+  try { await navigator.clipboard.writeText(texto); return true; } catch (e) {}
+  const campo = document.createElement("textarea");   // reserva para navegadores sem a API (ou sem https)
+  campo.value = texto; campo.style.position = "fixed"; campo.style.opacity = "0";
+  document.body.append(campo); campo.select();
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (e) {}
+  campo.remove();
+  return ok;
+}
+
+// Cupons: só os válidos hoje; sem nenhum, a seção fica escondida.
+async function carregarCupons() {
+  let validos = [];
   try {
-    const resposta = await fetch("grupo.json", { cache: "no-cache" });
-    if (!resposta.ok) throw new Error(resposta.status);
-    const link = String((await resposta.json()).whatsapp || "");
-    if (!/^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+$/.test(link)) throw new Error("link inválido");
-    botao.href = link;
-    botao.hidden = false;
-  } catch (e) {
-    document.getElementById("alt-telegram").classList.add("sozinho");
+    const hoje = hojeSaoPaulo();
+    validos = (await lerJson("cupons.json")).filter((c) => !vencida(c, hoje) && c.codigo && c.loja);
+  } catch (e) {}
+  if (!validos.length) return;
+  const caixa = document.getElementById("cupons");
+  for (const c of validos) {
+    const card = elemento("div", "cupom");
+    card.append(elemento("b", "", c.loja));
+    if (c.descricao) card.append(elemento("p", "", c.descricao));
+    card.append(elemento("span", "codigo", c.codigo));
+    const acoes = elemento("div", "acoes");
+    const botao = elemento("button", "", "Copiar cupom");
+    botao.type = "button";
+    botao.addEventListener("click", async () => {
+      botao.textContent = (await copiar(String(c.codigo))) ? "Copiado ✅" : "Selecione e copie o código";
+      setTimeout(() => { botao.textContent = "Copiar cupom"; }, 2500);
+    });
+    acoes.append(botao);
+    if (String(c.link || "").startsWith("https://")) {
+      const loja = elemento("a", "", "Ir à loja");
+      loja.href = c.link; loja.target = "_blank"; loja.rel = "noopener sponsored";
+      loja.addEventListener("click", () => registrar("clique_oferta", "cupom:" + c.loja));
+      acoes.append(loja);
+    }
+    card.append(acoes);
+    caixa.append(card);
   }
+  document.getElementById("sec-cupons").hidden = false;
 }
 
 registrar("visita");
@@ -309,18 +337,12 @@ for (const [id, nome] of [["entrar-whatsapp", "clique_whatsapp"], ["abrir-telegr
     ["abrir-chrome", "clique_chrome"], ["abrir-app", "clique_app_direto"]]) {
   document.getElementById(id).addEventListener("click", () => registrar(nome));
 }
-// Oferta vencida: o botão faz o mesmo que o botão verde (clique_whatsapp + Lead), via clique nele.
-// Sem o link do grupo, cai no Telegram.
-for (const id of ["produto-grupo", "ofertas-grupo"]) document.getElementById(id).addEventListener("click", () => {
-  const whatsapp = document.getElementById("entrar-whatsapp");
-  (whatsapp.hidden ? document.getElementById("abrir-telegram") : whatsapp).click();
-});
 document.getElementById("ver-oferta").addEventListener("click", () => registrar("clique_oferta", new URLSearchParams(location.search).get("utm_content")));
-document.getElementById("ofertas").addEventListener("click", (e) => { const card = e.target.closest(".of"); if (card) registrar("clique_exemplo", card.querySelector("img").alt); });
-produtoDaUrl(location.search).then((p) => { if (!(p && mostrarProduto(p))) mostrarOfertas(); });
 ajustarAndroid(navigator.userAgent, location.search);
 carregarGrupo();
-document.getElementById("aviso-app").hidden = !dentroDoApp(navigator.userAgent);
+carregarProduto(location.search);
+carregarOfertas();
+carregarCupons();
 </script>
 </body>
 </html>
