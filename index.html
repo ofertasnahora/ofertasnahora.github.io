@@ -28,6 +28,11 @@ body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;backgr
 .produto .antes{display:block;color:#8a8a8a;font-size:15px;margin-top:8px}
 .produto .agora{display:block;color:#e22c26;font-size:32px;font-weight:800;line-height:1.1}
 .btn-oferta{display:block;margin-top:14px;background:#e85d04;color:#fff;font-size:20px;font-weight:800;padding:16px;border-radius:16px;text-decoration:none;box-shadow:0 6px 16px rgba(232,93,4,.4)}
+.vencida{display:block;font-size:12px;font-weight:700;color:#777;background:#eee;border-radius:20px;padding:3px 10px;margin:6px auto 0;width:max-content;max-width:100%}
+.produto .vencida{font-size:14px;padding:4px 12px}
+.aviso-vencida{font-size:15px;font-weight:600;color:#333;line-height:1.35;margin:12px 0 0}
+.aviso-vencida.curto{font-size:13px;text-align:center;margin:10px 14px 0}
+.btn-grupo{display:block;width:100%;margin-top:14px;border:0;cursor:pointer;font-family:inherit;background:#229ED9;color:#fff;font-size:20px;font-weight:800;padding:16px;border-radius:16px;box-shadow:0 6px 16px rgba(34,158,217,.4)}
 .conferido{display:block;font-size:11px;color:#8a8a8a;margin-top:4px}
 .of{text-decoration:none;color:inherit}
 .convite{font-size:16px;font-weight:600;color:#333;margin:0 0 14px;line-height:1.35}
@@ -86,9 +91,16 @@ src="https://www.facebook.com/tr?id=1209300258323677&ev=PageView&noscript=1"
     <span class="agora" id="produto-agora"></span>
     <small class="conferido" id="produto-conferido" hidden></small>
     <a class="btn-oferta" id="ver-oferta" href="#" target="_blank" rel="noopener sponsored">Ver oferta</a>
+    <span class="vencida" id="produto-vencida" hidden>Oferta disponível anteriormente</span>
+    <p class="aviso-vencida" id="produto-aviso" hidden>Ofertas assim duram poucas horas. Entre no grupo para não perder as próximas.</p>
+    <button class="btn-grupo" id="produto-grupo" type="button" hidden>Entrar no grupo</button>
   </section>
 
   <div class="ofertas" id="ofertas"></div>
+  <div id="ofertas-vencidas" hidden>
+    <p class="aviso-vencida curto">Ofertas assim duram poucas horas. Entre no grupo para não perder as próximas.</p>
+    <div style="margin:0 14px"><button class="btn-grupo" id="ofertas-grupo" type="button">Entrar no grupo</button></div>
+  </div>
   <p class="lbl" id="lbl">Exemplos de ofertas do canal</p>
 
   <main class="main">
@@ -259,13 +271,33 @@ function formatarPreco(valor) {
   return "R$ " + Number(valor).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
+// Data de hoje no fuso de São Paulo (AAAA-MM-DD). valido_ate vale até o fim desse dia;
+// sem valido_ate (ou em formato inválido) o item conta como vencido.
+function hojeSaoPaulo() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+}
+function vencida(item, hoje) {
+  const v = String((item && item.valido_ate) || "");
+  return !/^\d{4}-\d{2}-\d{2}$/.test(v) || v < hoje;
+}
+
 function mostrarProduto(p) {
+  const expirado = vencida(p, hojeSaoPaulo());
   const por = Number(p.preco_por), de = Number(p.preco_de);
   const link = String(p.link || "");
-  if (!(de > por && por > 0) || !link.startsWith("https://")) return false;
+  if (!expirado && (!(de > por && por > 0) || !link.startsWith("https://"))) return false;
+  if (expirado && !(p.titulo && p.foto)) return false;
   const foto = document.getElementById("produto-foto");
   foto.src = p.foto; foto.alt = p.titulo;
   document.getElementById("produto-titulo").textContent = p.titulo;
+  if (expirado) {
+    for (const id of ["produto-off", "produto-antes", "produto-agora", "produto-conferido", "ver-oferta"]) document.getElementById(id).hidden = true;
+    for (const id of ["produto-vencida", "produto-aviso", "produto-grupo"]) document.getElementById(id).hidden = false;
+    document.getElementById("produto").hidden = false;
+    document.getElementById("convite").hidden = false;
+    document.getElementById("ofertas").hidden = document.getElementById("lbl").hidden = true;
+    return true;
+  }
   document.getElementById("produto-off").textContent = Math.round((1 - por / de) * 100) + "% OFF";
   document.getElementById("produto-antes").textContent = "de " + formatarPreco(de);
   document.getElementById("produto-agora").textContent = "por " + formatarPreco(por);
@@ -299,13 +331,23 @@ async function mostrarOfertas() {
   try {
     const resposta = await fetch("ofertas.json", { cache: "no-cache" });
     if (!resposta.ok) throw new Error(resposta.status);
+    const hoje = hojeSaoPaulo();
     for (const o of (await resposta.json()).slice(0, 3)) {
-      const card = document.createElement(String(o.link).startsWith("https://") ? "a" : "div");
+      const expirado = vencida(o, hoje);
+      const card = document.createElement(!expirado && String(o.link).startsWith("https://") ? "a" : "div");
       card.className = "of";
       if (card.tagName === "A") { card.href = o.link; card.target = "_blank"; card.rel = "noopener sponsored"; }
       const foto = document.createElement("img");
       foto.className = "foto"; foto.src = o.imagem; foto.alt = o.titulo;
       card.append(foto);
+      if (expirado) {
+        const etiqueta = document.createElement("span");
+        etiqueta.className = "vencida"; etiqueta.textContent = "Oferta disponível anteriormente";
+        card.append(etiqueta);
+        document.getElementById("ofertas-vencidas").hidden = false;
+        caixa.append(card);
+        continue;
+      }
       for (const [classe, texto] of [["off", o.off + " OFF"], ["antes", "R$ " + o.antes], ["agora", "R$ " + o.agora]]) {
         const linha = document.createElement("span");
         linha.className = classe; linha.textContent = texto;
@@ -323,6 +365,8 @@ for (const [id, nome] of [["abrir-telegram", "clique_telegram"], ["abrir-web", "
     ["abrir-chrome", "clique_chrome"], ["abrir-app", "clique_app_direto"]]) {
   document.getElementById(id).addEventListener("click", () => registrar(nome));
 }
+// Oferta vencida: o botão faz o mesmo que o botão azul (clique_telegram + Lead), via clique nele
+for (const id of ["produto-grupo", "ofertas-grupo"]) document.getElementById(id).addEventListener("click", () => document.getElementById("abrir-telegram").click());
 document.getElementById("ver-oferta").addEventListener("click", () => registrar("clique_oferta", new URLSearchParams(location.search).get("utm_content")));
 document.getElementById("ofertas").addEventListener("click", (e) => { const card = e.target.closest(".of"); if (card) registrar("clique_exemplo", card.querySelector("img").alt); });
 produtoDaUrl(location.search).then((p) => { if (!(p && mostrarProduto(p))) mostrarOfertas(); });
