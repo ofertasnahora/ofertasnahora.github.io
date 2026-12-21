@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas na Hora: até 60% OFF no Mercado Livre e AliExpress</title>
-<meta name="description" content="Entre grátis no nosso canal e receba as melhores ofertas todo dia.">
+<title>Ofertas na Hora: grupo de ofertas no WhatsApp, até 60% OFF</title>
+<meta name="description" content="Entre grátis no nosso grupo do WhatsApp e receba as melhores ofertas todo dia. Só os admins postam.">
 <meta name="theme-color" content="#e8380d">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -32,27 +32,21 @@ body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;backgr
 .produto .vencida{font-size:14px;padding:4px 12px}
 .aviso-vencida{font-size:15px;font-weight:600;color:#333;line-height:1.35;margin:12px 0 0}
 .aviso-vencida.curto{font-size:13px;text-align:center;margin:10px 14px 0}
-.btn-grupo{display:block;width:100%;margin-top:14px;border:0;cursor:pointer;font-family:inherit;background:#229ED9;color:#fff;font-size:20px;font-weight:800;padding:16px;border-radius:16px;box-shadow:0 6px 16px rgba(34,158,217,.4)}
+.btn-grupo{display:block;width:100%;margin-top:14px;border:0;cursor:pointer;font-family:inherit;background:#17a34a;color:#fff;font-size:20px;font-weight:800;padding:16px;border-radius:16px;box-shadow:0 6px 16px rgba(23,163,74,.4)}
 .conferido{display:block;font-size:11px;color:#8a8a8a;margin-top:4px}
 .of{text-decoration:none;color:inherit}
 .convite{font-size:16px;font-weight:600;color:#333;margin:0 0 14px;line-height:1.35}
 .lbl{text-align:center;font-size:12px;color:#777;margin:8px 0 0}
 .main{padding:18px 18px 8px;text-align:center}
-.btn-tg{display:flex;align-items:center;justify-content:center;gap:10px;background:#229ED9;color:#fff;font-size:20px;font-weight:800;padding:18px;border-radius:16px;text-decoration:none;box-shadow:0 6px 16px rgba(34,158,217,.4)}
-.btn-chrome{margin-top:10px;background:#fff;color:#229ED9;border:2px solid #229ED9}
-.free{font-size:13px;color:#555;margin-top:8px}
-.app-link{display:inline-block;font-size:13px;color:#1a7fb0;margin-top:10px}
-.fbtip{margin-top:12px;background:#fff7d6;border:1px solid #f1d36b;border-radius:12px;padding:10px 12px;font-size:13px;text-align:left}
-.card{background:#fff;margin:16px 14px;border-radius:18px;padding:18px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
-.card h2{font-size:18px;margin-bottom:4px}
-.card p{font-size:14px;color:#555;margin-bottom:12px}
-.card .campo{width:100%;font-size:16px;padding:13px;border:1px solid #ddd;border-radius:12px;margin-bottom:10px}
-.card .aceite{display:flex;gap:8px;font-size:13px;color:#444;align-items:flex-start;margin:2px 0 12px}
-.btn-wa{width:100%;background:#25D366;color:#fff;font-size:18px;font-weight:800;padding:15px;border:0;border-radius:14px}
-.card #retorno{margin:10px 0 0;text-align:center;font-weight:600}
-.card #retorno:empty{display:none}
-.card #retorno.erro{color:#b00020}
-.card #retorno.ok{color:#146c2e}
+.destaque{font-size:16px;font-weight:700;color:#1d1d1f;line-height:1.35;margin:0 0 14px}
+.btn-wpp{display:flex;align-items:center;justify-content:center;gap:12px;background:#17a34a;color:#fff;font-size:21px;font-weight:800;line-height:1.2;padding:20px 16px;border-radius:18px;text-decoration:none;box-shadow:0 8px 20px rgba(23,163,74,.45)}
+.btn-wpp svg{flex:none}
+.free{font-size:13px;color:#555;margin-top:10px}
+.alt{font-size:14px;color:#555;margin-top:22px}
+.alt a{color:#1a7fb0;font-weight:700}
+.alt.sozinho a{display:block;background:#229ED9;color:#fff;font-size:20px;padding:18px;border-radius:16px;text-decoration:none;box-shadow:0 6px 16px rgba(34,158,217,.4)}
+.app-link{display:inline-block;font-size:13px;color:#1a7fb0;margin:8px 8px 0}
+.fbtip{background:#fff7d6;border-bottom:1px solid #f1d36b;padding:8px 14px;font-size:12px;text-align:center;color:#4a3b00}
 footer{text-align:center;font-size:12px;color:#888;padding:6px 20px 26px;line-height:1.5}
 footer a{color:#777}
 [hidden]{display:none!important}
@@ -77,9 +71,10 @@ src="https://www.facebook.com/tr?id=1209300258323677&ev=PageView&noscript=1"
 </head>
 <body>
 <div class="pagina">
+  <p class="fbtip" id="aviso-app" hidden>Se o botão não abrir, toque nos 3 pontinhos e escolha Abrir no navegador</p>
   <header class="hero">
     <img class="logo" src="img/logo.png" alt="Ofertas na Hora" width="76" height="76">
-    <h1>Canal de ofertas <span class="dest">grátis</span> no Telegram</h1>
+    <h1>Grupo de ofertas <span class="dest">grátis</span> no WhatsApp</h1>
     <p>Até 60% OFF no Mercado Livre e AliExpress, todo dia</p>
   </header>
 
@@ -101,32 +96,18 @@ src="https://www.facebook.com/tr?id=1209300258323677&ev=PageView&noscript=1"
     <p class="aviso-vencida curto">Ofertas assim duram poucas horas. Entre no grupo para não perder as próximas.</p>
     <div style="margin:0 14px"><button class="btn-grupo" id="ofertas-grupo" type="button">Entrar no grupo</button></div>
   </div>
-  <p class="lbl" id="lbl">Exemplos de ofertas do canal</p>
+  <p class="lbl" id="lbl">Exemplos de ofertas do grupo</p>
 
   <main class="main">
-    <p class="convite" id="convite" hidden>Essa e outras ofertas como ela todo dia, grátis, no nosso canal do Telegram</p>
-    <a class="btn-tg" id="abrir-telegram" href="tg://resolve?domain=ofertasnahora"><svg viewBox="0 0 24 24" width="24" height="24" fill="#fff" aria-hidden="true"><path d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.33c-.27.27-.5.5-1.02.5l.36-5.12 9.32-8.42c.4-.36-.09-.56-.63-.2L5.83 13.3.87 11.75c-1.08-.34-1.1-1.08.22-1.6L20.5 2.68c.9-.33 1.68.2 1.4 1.62z"/></svg>Abrir no Telegram</a>
+    <p class="convite" id="convite" hidden>Essa e outras ofertas como ela todo dia, grátis, no nosso grupo do WhatsApp</p>
+    <p class="destaque">Só os admins postam: você recebe só as ofertas, sem conversa.</p>
+    <a class="btn-wpp" id="entrar-whatsapp" href="#" rel="noopener" hidden><svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.43 15.1L2 22l5.04-1.58A9.9 9.9 0 1 0 12.04 2zm5.8 14.05c-.25.7-1.43 1.34-1.98 1.39-.5.05-1.13.07-1.82-.15a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.45.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.09 1.31 2.39 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg><span>Entrar no grupo de ofertas do WhatsApp</span></a>
+    <p class="free">Grátis • saia quando quiser</p>
+    <p class="alt" id="alt-telegram">Prefere Telegram? <a id="abrir-telegram" href="tg://resolve?domain=ofertasnahora">Entre no canal</a></p>
     <a class="app-link" id="abrir-web" href="https://web.telegram.org/k/#@ofertasnahora">Não tem o app? Abrir no Telegram Web</a>
-    <a class="btn-tg btn-chrome" id="abrir-chrome" href="intent://ofertasnahora.github.io/#Intent;scheme=https;package=com.android.chrome;end" hidden>Abrir no Chrome</a>
-    <p class="free">Grátis • sem conversa, só ofertas • saia quando quiser</p>
+    <a class="app-link" id="abrir-chrome" href="intent://ofertasnahora.github.io/#Intent;scheme=https;package=com.android.chrome;end" hidden>Abrir no Chrome</a>
     <a class="app-link" id="abrir-app" href="tg://join?invite=KH7x8DzSL1U1NzMx">Abrir direto no app</a>
-    <p class="fbtip" id="aviso-app" hidden>⚠️ Não abriu? Toque nos ⋮ ou ··· no canto da tela e escolha 'Abrir no navegador'.</p>
   </main>
-
-  <section class="card">
-    <h2>💬 Canal no WhatsApp chegando</h2>
-    <p>Prefere WhatsApp? Deixe seu número e te avisamos primeiro.</p>
-    <form id="form" novalidate>
-      <input class="campo" type="text" id="nome" maxlength="80" autocomplete="name" placeholder="Seu nome (opcional)" aria-label="Seu nome (opcional)">
-      <input class="campo" type="tel" id="whatsapp" inputmode="tel" autocomplete="tel-national" maxlength="20" placeholder="WhatsApp com DDD" aria-label="WhatsApp com DDD" required>
-      <label class="aceite">
-        <input type="checkbox" id="aceito" required>
-        <span>Aceito receber o convite e ofertas do Ofertas na Hora pelo WhatsApp. Posso sair quando quiser.</span>
-      </label>
-      <button class="btn-wa" id="enviar" type="submit">Me avise</button>
-      <p id="retorno" role="status"></p>
-    </form>
-  </section>
 
   <footer>
     Links de afiliado: podemos receber comissão pelas compras, sem custo extra para você.<br>
@@ -135,26 +116,9 @@ src="https://www.facebook.com/tr?id=1209300258323677&ev=PageView&noscript=1"
 </div>
 
 <script>
-// Chave anon (pública) do Supabase: só consegue INSERIR na lista de espera e nos eventos da página. NUNCA colocar a service_role aqui.
+// Chave anon (pública) do Supabase: só consegue INSERIR nos eventos da página (e na antiga lista de espera). NUNCA colocar a service_role aqui.
 const SUPABASE_URL = "https://qxovxxpswsvfpgbocyxc.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_MNt4Uh2InWv7PsDEYEQm4w_bMNx5EPl";
-const CONVITE = "KH7x8DzSL1U1NzMx";
-const DDDS = [11,12,13,14,15,16,17,18,19,21,22,24,27,28,31,32,33,34,35,37,38,41,42,43,44,45,46,47,48,49,
-  51,53,54,55,61,62,63,64,65,66,67,68,69,71,73,74,75,77,79,81,82,83,84,85,86,87,88,89,91,92,93,94,95,96,97,98,99];
-
-// "(11) 91234-5678" ou "+55 11 91234-5678" -> "5511912345678"; null se não for celular brasileiro
-function normalizarWhatsapp(texto) {
-  if (!/^\+?[\d\s().-]+$/.test(texto.trim())) return null;
-  let n = texto.replace(/\D/g, "");
-  if (n.length === 13 && n.startsWith("55")) n = n.slice(2);
-  if (!/^\d{2}9\d{8}$/.test(n) || !DDDS.includes(Number(n.slice(0, 2)))) return null;
-  return "55" + n;
-}
-
-function origemDaUrl(busca) {
-  const p = new URLSearchParams(busca);
-  return [p.get("utm_campaign"), p.get("utm_content")].filter(Boolean).join("/").slice(0, 120) || null;
-}
 
 function dentroDoApp(userAgent) { return /FBAN|FBAV|Instagram/.test(userAgent); }
 
@@ -174,9 +138,9 @@ function navegadorDe(userAgent) {
 
 // Contagem anônima do funil: sem identificador, IP ou userAgent. keepalive deixa o envio terminar
 // mesmo que a página saia; ninguém espera a resposta, e uma falha nunca atrapalha o clique.
-// Pixel da Meta: Lead só nos toques que levam ao Telegram (e no cadastro do WhatsApp);
+// Pixel da Meta: Lead só nos toques que levam ao grupo do WhatsApp ou ao Telegram;
 // clique_oferta e clique_exemplo viram ViewContent; a visita fica de fora.
-const EVENTOS_LEAD = ["clique_telegram", "clique_app_direto", "clique_chrome", "clique_web", "form_whatsapp"];
+const EVENTOS_LEAD = ["clique_whatsapp", "clique_telegram", "clique_app_direto", "clique_chrome", "clique_web"];
 const EVENTOS_VIEWCONTENT = ["clique_oferta", "clique_exemplo"];
 
 // "item" = id do produto ou do exemplo; só vai ao Pixel, o registro do Supabase não muda.
@@ -184,7 +148,7 @@ function registrar(evento, item) {
   try {
     const p = new URLSearchParams(location.search);
     const utm = (nome) => (p.get(nome) || "").slice(0, 120) || null;
-    // Pixel: só o nome do toque e a campanha; nunca nome ou telefone do formulário.
+    // Pixel: só o nome do toque e a campanha.
     try {
       if (EVENTOS_LEAD.includes(evento) && window.fbq) {
         fbq("track", "Lead", { content_name: evento, content_category: utm("utm_content") || "" });
@@ -213,48 +177,12 @@ function cabecalhosSupabase() {
   return cabecalhos;
 }
 
-async function enviar(evento) {
-  evento.preventDefault();
-  const retorno = document.getElementById("retorno");
-  const botao = document.getElementById("enviar");
-  const dizer = (texto, classe) => { retorno.textContent = texto; retorno.className = classe; };
-
-  const whatsapp = normalizarWhatsapp(document.getElementById("whatsapp").value);
-  if (!whatsapp) return dizer("Confira o número: DDD + celular, ex.: (11) 91234-5678.", "erro");
-  if (!document.getElementById("aceito").checked) return dizer("Marque a caixinha de aceite para continuar.", "erro");
-
-  botao.disabled = true;
-  dizer("Enviando…", "");
-  try {
-    const resposta = await fetch(SUPABASE_URL + "/rest/v1/interessados_whatsapp", {
-      method: "POST",
-      headers: cabecalhosSupabase(),
-      body: JSON.stringify({
-        nome: document.getElementById("nome").value.trim().slice(0, 80) || null,
-        whatsapp: whatsapp,
-        consentimento: true,
-        origem: origemDaUrl(location.search),
-        user_agent: navigator.userAgent.slice(0, 500),
-      }),
-    });
-    // 409 = número já cadastrado: mesma mensagem de sucesso
-    if (!resposta.ok && resposta.status !== 409) throw new Error(resposta.status);
-    registrar("form_whatsapp");
-    document.getElementById("form").reset();
-    dizer("Pronto! Vamos te avisar quando o canal do WhatsApp abrir.", "ok");
-  } catch (e) {
-    dizer("Não consegui enviar agora. Tente de novo em instantes.", "erro");
-  } finally {
-    botao.disabled = false;
-  }
-}
-
 // Android: o navegador interno não abre o Telegram (testado no Instagram) e o link do app muda
 const APP_ANDROID = "intent://resolve?domain=ofertasnahora#Intent;scheme=tg;package=org.telegram.messenger;" +
   "S.browser_fallback_url=https%3A%2F%2Ft.me%2Fofertasnahora;end";
 function ajustarAndroid(userAgent, busca) {
   if (!/Android/.test(userAgent)) return;
-  // no Android o botão azul vai ao app pelo intent (com t.me só de reserva), e os links pequenos somem
+  // no Android o link do Telegram vai ao app pelo intent (com t.me só de reserva), e os links pequenos somem
   document.getElementById("abrir-telegram").href = APP_ANDROID;
   document.getElementById("abrir-app").hidden = true;
   document.getElementById("abrir-web").hidden = true;
@@ -360,18 +288,38 @@ async function mostrarOfertas() {
   }
 }
 
+// O link do grupo vem de grupo.json: quando o grupo enche, basta trocar o link lá.
+// Se o arquivo falhar ou o link não for de grupo do WhatsApp, o botão não aparece e o Telegram vira a opção principal.
+async function carregarGrupo() {
+  const botao = document.getElementById("entrar-whatsapp");
+  try {
+    const resposta = await fetch("grupo.json", { cache: "no-cache" });
+    if (!resposta.ok) throw new Error(resposta.status);
+    const link = String((await resposta.json()).whatsapp || "");
+    if (!/^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+$/.test(link)) throw new Error("link inválido");
+    botao.href = link;
+    botao.hidden = false;
+  } catch (e) {
+    document.getElementById("alt-telegram").classList.add("sozinho");
+  }
+}
+
 registrar("visita");
-for (const [id, nome] of [["abrir-telegram", "clique_telegram"], ["abrir-web", "clique_web"],
+for (const [id, nome] of [["entrar-whatsapp", "clique_whatsapp"], ["abrir-telegram", "clique_telegram"], ["abrir-web", "clique_web"],
     ["abrir-chrome", "clique_chrome"], ["abrir-app", "clique_app_direto"]]) {
   document.getElementById(id).addEventListener("click", () => registrar(nome));
 }
-// Oferta vencida: o botão faz o mesmo que o botão azul (clique_telegram + Lead), via clique nele
-for (const id of ["produto-grupo", "ofertas-grupo"]) document.getElementById(id).addEventListener("click", () => document.getElementById("abrir-telegram").click());
+// Oferta vencida: o botão faz o mesmo que o botão verde (clique_whatsapp + Lead), via clique nele.
+// Sem o link do grupo, cai no Telegram.
+for (const id of ["produto-grupo", "ofertas-grupo"]) document.getElementById(id).addEventListener("click", () => {
+  const whatsapp = document.getElementById("entrar-whatsapp");
+  (whatsapp.hidden ? document.getElementById("abrir-telegram") : whatsapp).click();
+});
 document.getElementById("ver-oferta").addEventListener("click", () => registrar("clique_oferta", new URLSearchParams(location.search).get("utm_content")));
 document.getElementById("ofertas").addEventListener("click", (e) => { const card = e.target.closest(".of"); if (card) registrar("clique_exemplo", card.querySelector("img").alt); });
 produtoDaUrl(location.search).then((p) => { if (!(p && mostrarProduto(p))) mostrarOfertas(); });
 ajustarAndroid(navigator.userAgent, location.search);
-document.getElementById("form").addEventListener("submit", enviar);
+carregarGrupo();
 document.getElementById("aviso-app").hidden = !dentroDoApp(navigator.userAgent);
 </script>
 </body>
