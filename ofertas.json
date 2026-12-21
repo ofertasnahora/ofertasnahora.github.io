@@ -1,56 +1,112 @@
 [
   {
-    "titulo": "La Vie Est Belle Lancôme Eau de Parfum 30ml",
+    "titulo": "Pó Translúcido Facial Solto Boca Rosa by Payot",
+    "antes": "79,99",
+    "agora": "19,99",
+    "off": "75%",
+    "imagem": "img/ofertas/130.jpg",
+    "link": "https://s.shopee.com.br/4fyk3HTSBW",
+    "valido_ate": "2026-12-21",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Lip Gloss 3D Hydra Gloss Kiko Milano",
+    "antes": "169,99",
+    "agora": "20,99",
+    "off": "87%",
+    "imagem": "img/ofertas/129.jpg",
+    "link": "https://s.shopee.com.br/6q3EdDa1oZ",
+    "valido_ate": "2026-12-21",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Cetaphil Loção Hidratante Corporal e Facial Pele Sensível 1L",
+    "antes": "205,90",
+    "agora": "109,90",
+    "off": "46%",
+    "imagem": "img/ofertas/128.jpg",
+    "link": "https://meli.la/1FyJLn3",
+    "valido_ate": "2026-12-21",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Perfume La Vie Est Belle Lancôme Eau de Parfum 30ml",
     "antes": "599,00",
     "agora": "286,51",
     "off": "52%",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-O.webp",
+    "imagem": "img/ofertas/100.jpg",
     "link": "https://meli.la/2QdLa83",
-    "valido_ate": "2026-12-21"
+    "valido_ate": "2026-12-21",
+    "categoria": "beleza"
   },
   {
-    "titulo": "Effaclar Corretor Poros e Oleosidade La Roche-Posay 40ml",
-    "antes": "131,90",
-    "agora": "82,90",
-    "off": "37%",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_823460-MLA118062755785_092026-O.webp",
-    "link": "https://meli.la/1fqPKXY",
-    "valido_ate": "2026-12-21"
+    "titulo": "Jogo de Lençol Queen 3 Peças Malha 100% Algodão",
+    "antes": "119,99",
+    "agora": "75,99",
+    "off": "36%",
+    "imagem": "img/ofertas/99.jpg",
+    "link": "https://meli.la/1ymTVXa",
+    "valido_ate": "2026-12-21",
+    "categoria": "casa"
   },
   {
-    "titulo": "Prancha Alisadora Mondial Golden Rose",
-    "antes": "199,00",
-    "agora": "98,94",
-    "off": "50%",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_937184-MLA100013378601_122025-O.webp",
-    "link": "https://meli.la/157tDkM",
-    "valido_ate": "2026-12-21"
+    "titulo": "Jogo de Panelas Antiaderente 6 Peças Brinox Sirius Vanilla",
+    "antes": "1.199,00",
+    "agora": "629,91",
+    "off": "47%",
+    "imagem": "img/ofertas/98.jpg",
+    "link": "https://meli.la/1ejnoHT",
+    "valido_ate": "2026-12-21",
+    "categoria": "casa"
   },
   {
-    "titulo": "Sandália Vizzano Salto Médio Marrom",
-    "antes": "149,99",
-    "agora": "67,74",
-    "off": "55%",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_952071-MLB111598286567_052026-O-sandalia-vizzano-salto-medio-grosso-fashion-marrom-feminino.webp",
-    "link": "https://meli.la/2LVorxy",
-    "valido_ate": "2026-12-21"
+    "titulo": "Blusa Feminina de Um Ombro Só em Renda",
+    "antes": "79,90",
+    "agora": "34,82",
+    "off": "56%",
+    "imagem": "img/ofertas/97.jpg",
+    "link": "https://meli.la/1apAri1",
+    "valido_ate": "2026-12-21",
+    "categoria": "moda"
   },
   {
-    "titulo": "Calça Jeans Wide Leg Cintura Alta",
+    "titulo": "Calça Jeans Wide Leg Feminina Cintura Alta",
     "antes": "109,99",
     "agora": "47,90",
     "off": "56%",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_643223-MLB108256614970_032026-O-calca-jeans-wide-leg-feminina-pantalona-larga-cintura-alta.webp",
+    "imagem": "img/ofertas/96.jpg",
     "link": "https://meli.la/2V7VT7b",
-    "valido_ate": "2026-12-21"
+    "valido_ate": "2026-12-21",
+    "categoria": "moda"
   },
   {
-    "titulo": "Kit 4 Potes Herméticos de Vidro Yab",
-    "antes": "150,00",
-    "agora": "67,89",
-    "off": "55%",
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_702689-MLB122425021467_112026-O.webp",
-    "link": "https://meli.la/2BSBui8",
-    "valido_ate": "2026-12-21"
+    "titulo": "Sandália Vizzano Salto Médio Grosso Marrom Feminina",
+    "antes": "149,99",
+    "agora": "67,74",
+    "off": "54%",
+    "imagem": "img/ofertas/95.jpg",
+    "link": "https://meli.la/2LVorxy",
+    "valido_ate": "2026-12-21",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Prancha Alisadora Mondial Golden Rose Bivolt P-20",
+    "antes": "199,00",
+    "agora": "98,94",
+    "off": "50%",
+    "imagem": "img/ofertas/94.jpg",
+    "link": "https://meli.la/157tDkM",
+    "valido_ate": "2026-12-21",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Coffret Armani Beauty My Way Eau de Parfum Feminino 90ml",
+    "antes": "1.249,00",
+    "agora": "697,16",
+    "off": "44%",
+    "imagem": "img/ofertas/93.jpg",
+    "link": "https://meli.la/19GLU6j",
+    "valido_ate": "2026-12-21",
+    "categoria": "beleza"
   }
 ]
