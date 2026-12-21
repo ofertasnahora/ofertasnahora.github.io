@@ -162,10 +162,13 @@ function navegadorDe(userAgent) {
 
 // Contagem anônima do funil: sem identificador, IP ou userAgent. keepalive deixa o envio terminar
 // mesmo que a página saia; ninguém espera a resposta, e uma falha nunca atrapalha o clique.
-// Eventos que viram "Lead" no Pixel da Meta (visita e clique_chrome ficam de fora).
-const EVENTOS_LEAD = ["clique_oferta", "clique_exemplo", "clique_telegram", "clique_web", "clique_app_direto", "form_whatsapp"];
+// Pixel da Meta: Lead só nos toques que levam ao Telegram (e no cadastro do WhatsApp);
+// clique_oferta e clique_exemplo viram ViewContent; a visita fica de fora.
+const EVENTOS_LEAD = ["clique_telegram", "clique_app_direto", "clique_chrome", "clique_web", "form_whatsapp"];
+const EVENTOS_VIEWCONTENT = ["clique_oferta", "clique_exemplo"];
 
-function registrar(evento) {
+// "item" = id do produto ou do exemplo; só vai ao Pixel, o registro do Supabase não muda.
+function registrar(evento, item) {
   try {
     const p = new URLSearchParams(location.search);
     const utm = (nome) => (p.get(nome) || "").slice(0, 120) || null;
@@ -173,6 +176,8 @@ function registrar(evento) {
     try {
       if (EVENTOS_LEAD.includes(evento) && window.fbq) {
         fbq("track", "Lead", { content_name: evento, content_category: utm("utm_content") || "" });
+      } else if (EVENTOS_VIEWCONTENT.includes(evento) && window.fbq) {
+        fbq("track", "ViewContent", { content_name: String(item || "").slice(0, 120), content_category: "oferta" });
       }
     } catch (e) {}
     fetch(SUPABASE_URL + "/rest/v1/eventos_pagina", {
@@ -318,8 +323,8 @@ for (const [id, nome] of [["abrir-telegram", "clique_telegram"], ["abrir-web", "
     ["abrir-chrome", "clique_chrome"], ["abrir-app", "clique_app_direto"]]) {
   document.getElementById(id).addEventListener("click", () => registrar(nome));
 }
-document.getElementById("ver-oferta").addEventListener("click", () => registrar("clique_oferta"));
-document.getElementById("ofertas").addEventListener("click", (e) => { if (e.target.closest(".of")) registrar("clique_exemplo"); });
+document.getElementById("ver-oferta").addEventListener("click", () => registrar("clique_oferta", new URLSearchParams(location.search).get("utm_content")));
+document.getElementById("ofertas").addEventListener("click", (e) => { const card = e.target.closest(".of"); if (card) registrar("clique_exemplo", card.querySelector("img").alt); });
 produtoDaUrl(location.search).then((p) => { if (!(p && mostrarProduto(p))) mostrarOfertas(); });
 ajustarAndroid(navigator.userAgent, location.search);
 document.getElementById("form").addEventListener("submit", enviar);
