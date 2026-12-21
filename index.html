@@ -37,6 +37,8 @@ section h2{font-size:19px;font-weight:800;padding:0 18px 10px}
 .agora{display:block;color:#e22c26;font-size:24px;font-weight:800;line-height:1.15}
 .ver{display:block;margin-top:auto;background:#e85d04;color:#fff;font-size:16px;font-weight:800;padding:12px;border-radius:14px;text-decoration:none}
 .item .agora{margin-bottom:10px}
+.anterior .foto{filter:grayscale(1);opacity:.6}
+.aviso-anterior{display:block;font-size:13px;font-weight:700;color:#777;margin:4px 0 10px}
 .destaque{margin:0 16px;background:#fff;border-radius:20px;padding:14px 14px 16px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .destaque .foto{width:100%;height:210px;object-fit:contain;display:block}
 .destaque h3{font-size:16px;line-height:1.3;margin:10px 0 6px;font-weight:700}
@@ -266,26 +268,39 @@ async function carregarProduto(busca) {
   } catch (e) {}
 }
 
-// Ofertas do dia: só as válidas hoje. Sem nenhuma (ou com o arquivo quebrado), a frase manda para o grupo.
+// Ofertas do dia: as válidas hoje aparecem com preço; as vencidas seguem na lista como "disponível
+// anteriormente", sem preço. Sem nenhuma válida (ou com o arquivo quebrado), a frase manda para o grupo.
+function cardOferta(o, anterior) {
+  const card = elemento("div", anterior ? "item anterior" : "item");
+  const foto = elemento("img", "foto"); foto.src = o.imagem; foto.alt = o.titulo; foto.loading = "lazy";
+  card.append(foto);
+  card.append(elemento("h3", "", o.titulo));
+  if (anterior) {
+    card.append(elemento("span", "aviso-anterior", "Oferta disponível anteriormente"));
+  } else {
+    if (o.off) card.append(elemento("span", "off", o.off + " OFF"));
+    if (o.antes) card.append(elemento("span", "antes", "R$ " + o.antes));
+    card.append(elemento("span", "agora", "R$ " + o.agora));
+  }
+  const ver = elemento("a", "ver", anterior ? "Ver na loja" : "Ver oferta");
+  ver.href = o.link; ver.target = "_blank"; ver.rel = "noopener sponsored";
+  ver.addEventListener("click", () => registrar("clique_oferta", o.titulo));
+  card.append(ver);
+  return card;
+}
+
 async function carregarOfertas() {
   const lista = document.getElementById("ofertas"), vazio = document.getElementById("ofertas-vazio");
-  let validas = [];
+  let itens = [];
   try {
-    const hoje = hojeSaoPaulo();
-    validas = (await lerJson("ofertas.json")).filter((o) => !vencida(o, hoje) && String(o.link).startsWith("https://") && o.titulo && o.imagem);
+    itens = (await lerJson("ofertas.json")).filter((o) => String(o.link).startsWith("https://") && o.titulo && o.imagem);
   } catch (e) {}
-  if (!validas.length) { vazio.hidden = false; return; }
-  for (const o of validas) {
-    const card = elemento("div", "item");
-    const foto = elemento("img", "foto"); foto.src = o.imagem; foto.alt = o.titulo; foto.loading = "lazy";
-    card.append(foto, elemento("h3", "", o.titulo), elemento("span", "off", o.off + " OFF"),
-      elemento("span", "antes", "R$ " + o.antes), elemento("span", "agora", "R$ " + o.agora));
-    const ver = elemento("a", "ver", "Ver oferta");
-    ver.href = o.link; ver.target = "_blank"; ver.rel = "noopener sponsored";
-    ver.addEventListener("click", () => registrar("clique_oferta", o.titulo));
-    card.append(ver);
-    lista.append(card);
-  }
+  const hoje = hojeSaoPaulo();
+  const validas = itens.filter((o) => !vencida(o, hoje)), anteriores = itens.filter((o) => vencida(o, hoje));
+  if (!validas.length) vazio.hidden = false;
+  if (!itens.length) return;
+  for (const o of validas) lista.append(cardOferta(o, false));
+  for (const o of anteriores) lista.append(cardOferta(o, true));
   lista.hidden = false;
 }
 
