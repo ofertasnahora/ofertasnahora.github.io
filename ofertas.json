@@ -1,5 +1,65 @@
 [
   {
+    "titulo": "Vestido Midi Feminino Crepe e Viscose",
+    "antes": "125,86",
+    "agora": "78,90",
+    "off": "37%",
+    "imagem": "img/ofertas/152.jpg",
+    "link": "https://meli.la/1ZjJitD",
+    "valido_ate": "2026-12-22",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Shorts Jeans Feminino Cintura Alta com Cordão",
+    "antes": "99,90",
+    "agora": "50,34",
+    "off": "49%",
+    "imagem": "img/ofertas/151.jpg",
+    "link": "https://meli.la/1Zhf27Q",
+    "valido_ate": "2026-12-22",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Cesto de Roupa Bambu Dobrável com Tampa 60L",
+    "antes": "129,90",
+    "agora": "44,16",
+    "off": "66%",
+    "imagem": "img/ofertas/150.jpg",
+    "link": "https://meli.la/1nHgdWm",
+    "valido_ate": "2026-12-22",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Jogo de Toalhas Buddemeyer Bella Extra Soft Banho 4 peças",
+    "antes": "229,90",
+    "agora": "149,92",
+    "off": "34%",
+    "imagem": "img/ofertas/149.jpg",
+    "link": "https://meli.la/25uKiKu",
+    "valido_ate": "2026-12-22",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Escova Rotativa Cerâmica Tourmaline Mondial Rose ERB-01",
+    "antes": "220,00",
+    "agora": "135,00",
+    "off": "38%",
+    "imagem": "img/ofertas/148.jpg",
+    "link": "https://meli.la/1VComoZ",
+    "valido_ate": "2026-12-22",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Protetor Solar Bastão FPS 90 com Cor Sallve 15g",
+    "antes": "79,90",
+    "agora": "52,00",
+    "off": "34%",
+    "imagem": "img/ofertas/147.jpg",
+    "link": "https://meli.la/344F9jm",
+    "valido_ate": "2026-12-22",
+    "categoria": "beleza"
+  },
+  {
     "titulo": "Jogo 6 Copos Baixos Diamond 300ml Vidro Grosso",
     "antes": "79,90",
     "agora": "29,03",
@@ -58,55 +118,5 @@
     "link": "https://s.click.aliexpress.com/e/_c4PkcSga",
     "valido_ate": "2026-12-22",
     "categoria": "beleza"
-  },
-  {
-    "titulo": "Cetaphil Creme Hidratante Corporal Pele Seca e Sensível 453g",
-    "antes": "134,90",
-    "agora": "67,04",
-    "off": "50%",
-    "imagem": "img/ofertas/135.jpg",
-    "link": "https://meli.la/19wGQcy",
-    "valido_ate": "2026-12-22",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Tênis Feminino Olimp Academia Corrida Caminhada",
-    "antes": "294,90",
-    "agora": "97,00",
-    "off": "67%",
-    "imagem": "img/ofertas/134.jpg",
-    "link": "https://meli.la/2EGnZn3",
-    "valido_ate": "2026-12-22",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans",
-    "antes": "110,90",
-    "agora": "62,99",
-    "off": "43%",
-    "imagem": "img/ofertas/133.jpg",
-    "link": "https://meli.la/2Cvurtz",
-    "valido_ate": "2026-12-22",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Toalha de Mesa 6 Lugares Tecido Jacquard Retangular",
-    "antes": "49,90",
-    "agora": "25,19",
-    "off": "49%",
-    "imagem": "img/ofertas/132.jpg",
-    "link": "https://meli.la/1KqvsKv",
-    "valido_ate": "2026-12-22",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Kit 10 Potes de Vidro Marmita Hermético 640ml Borossilicato",
-    "antes": "174,00",
-    "agora": "92,14",
-    "off": "47%",
-    "imagem": "img/ofertas/131.jpg",
-    "link": "https://meli.la/1UZBt2N",
-    "valido_ate": "2026-12-22",
-    "categoria": "casa"
   }
 ]
