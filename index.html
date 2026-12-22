@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ofertas na Hora: ofertas e cupons todo dia, grátis</title>
-<meta name="description" content="Entre grátis no grupo de ofertas do WhatsApp ou no canal do Telegram e receba as melhores ofertas todo dia. Só os admins postam.">
+<meta name="description" content="Entre grátis no grupo de ofertas do WhatsApp e receba as melhores ofertas todo dia. Só os admins postam.">
 <meta name="theme-color" content="#e8380d">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -14,14 +14,13 @@ body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;backgr
 .topo .logo{width:84px;height:84px;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .topo h1{font-size:26px;line-height:1.15;margin:12px 0 4px;font-weight:800}
 .topo .sub{font-size:16px;font-weight:400;line-height:1.3;margin:0 0 14px}
-.aviso{background:rgba(255,255,255,.95);color:#7a1a00;border-radius:14px;padding:10px 12px;font-size:13px;font-weight:600;line-height:1.35}
+.aviso{background:#fff;color:#7a1a00;text-align:center;margin-top:14px;border-radius:14px;padding:10px 12px;font-size:13px;font-weight:600;line-height:1.35}
 .botoes{padding:18px 16px 0}
 .pilula{display:flex;align-items:center;width:100%;height:60px;padding:0 16px;border-radius:999px;color:#fff;font-size:17px;font-weight:800;text-decoration:none;margin-top:12px}
 .pilula:first-child{margin-top:0}
 .pilula svg{flex:none;width:28px;height:28px}
 .pilula span{flex:1;text-align:center;padding:0 22px 0 6px;line-height:1.15;white-space:nowrap}
 .wpp{background:#17a34a;box-shadow:0 6px 16px rgba(23,163,74,.4)}
-.tg{background:#229ED9;box-shadow:0 6px 16px rgba(34,158,217,.4)}
 .mini{text-align:center;margin-top:8px}
 .mini a{display:inline-block;font-size:13px;color:#1a7fb0;margin:2px 8px}
 .free{text-align:center;font-size:13px;color:#555;margin-top:12px}
@@ -81,18 +80,15 @@ src="https://www.facebook.com/tr?id=1209300258323677&ev=PageView&noscript=1"
     <img class="logo" src="img/logo.png" alt="Ofertas na Hora" width="84" height="84">
     <h1>Ofertas na Hora</h1>
     <p class="sub">Achadinhos de beleza, moda e casa, todo dia</p>
-    <p class="aviso">🚨 Não conseguiu entrar? Toque nos 3 pontinhos no canto de cima e escolha Abrir no navegador</p>
   </header>
 
   <main class="botoes">
     <a class="pilula wpp" id="entrar-whatsapp" href="#" rel="noopener" hidden><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.43 15.1L2 22l5.04-1.58A9.9 9.9 0 1 0 12.04 2zm5.8 14.05c-.25.7-1.43 1.34-1.98 1.39-.5.05-1.13.07-1.82-.15a16.6 16.6 0 0 1-1.65-.61c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.45.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.09 1.31 2.39 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg><span>Grupo de ofertas no WhatsApp</span></a>
-    <a class="pilula tg" id="abrir-telegram" href="tg://resolve?domain=ofertasnahora"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.33c-.27.27-.5.5-1.02.5l.36-5.12 9.32-8.42c.4-.36-.09-.56-.63-.2L5.83 13.3.87 11.75c-1.08-.34-1.1-1.08.22-1.6L20.5 2.68c.9-.33 1.68.2 1.4 1.62z"/></svg><span>Canal de ofertas no Telegram</span></a>
     <div class="mini">
-      <a id="abrir-web" href="https://web.telegram.org/k/#@ofertasnahora">Telegram Web</a>
-      <a id="abrir-app" href="tg://join?invite=KH7x8DzSL1U1NzMx">Abrir direto no app</a>
       <a id="abrir-chrome" href="intent://ofertasnahora.github.io/#Intent;scheme=https;package=com.android.chrome;end" hidden>Abrir no Chrome</a>
     </div>
     <p class="free">Grátis • só os admins postam, sem conversa • saia quando quiser</p>
+    <p class="aviso">🚨 Não conseguiu entrar? Toque nos 3 pontinhos no canto de cima e escolha Abrir no navegador</p>
   </main>
 
   <section id="sec-destaque" hidden>
@@ -146,9 +142,9 @@ function navegadorDe(userAgent) {
 
 // Contagem anônima do funil: sem identificador, IP ou userAgent. keepalive deixa o envio terminar
 // mesmo que a página saia; ninguém espera a resposta, e uma falha nunca atrapalha o clique.
-// Pixel da Meta: Lead só nos toques que levam ao grupo do WhatsApp ou ao Telegram;
+// Pixel da Meta: Lead só no toque que leva ao grupo do WhatsApp;
 // clique_oferta e clique_exemplo viram ViewContent; a visita fica de fora.
-const EVENTOS_LEAD = ["clique_whatsapp", "clique_telegram", "clique_app_direto", "clique_chrome", "clique_web"];
+const EVENTOS_LEAD = ["clique_whatsapp"];
 const EVENTOS_VIEWCONTENT = ["clique_oferta", "clique_exemplo"];
 
 // "item" = id do produto ou do exemplo; só vai ao Pixel, o registro do Supabase não muda.
@@ -185,15 +181,8 @@ function cabecalhosSupabase() {
   return cabecalhos;
 }
 
-// Android: o navegador interno não abre o Telegram (testado no Instagram) e o link do app muda
-const APP_ANDROID = "intent://resolve?domain=ofertasnahora#Intent;scheme=tg;package=org.telegram.messenger;" +
-  "S.browser_fallback_url=https%3A%2F%2Ft.me%2Fofertasnahora;end";
 function ajustarAndroid(userAgent, busca) {
   if (!/Android/.test(userAgent)) return;
-  // no Android o link do Telegram vai ao app pelo intent (com t.me só de reserva), e os links pequenos somem
-  document.getElementById("abrir-telegram").href = APP_ANDROID;
-  document.getElementById("abrir-app").hidden = true;
-  document.getElementById("abrir-web").hidden = true;
   if (!/Instagram|FBAN|FBAV|FB_IAB|FBIOS/.test(userAgent)) return;
   const chrome = document.getElementById("abrir-chrome");
   // leva os utm_ junto, para o cadastro feito no Chrome continuar com a origem do anúncio
@@ -296,7 +285,11 @@ async function carregarOfertas() {
     itens = (await lerJson("ofertas.json")).filter((o) => String(o.link).startsWith("https://") && o.titulo && o.imagem);
   } catch (e) {}
   const hoje = hojeSaoPaulo();
-  const validas = itens.filter((o) => !vencida(o, hoje)), anteriores = itens.filter((o) => vencida(o, hoje));
+  // quem vem dos anúncios do teste 4 (beleza) vê primeiro as ofertas de beleza; a ordem dentro de cada parte não muda
+  const belezaPrimeiro = new URLSearchParams(location.search).get("utm_campaign") === "teste4";
+  const ordenar = (l) => belezaPrimeiro
+    ? [...l.filter((o) => o.categoria === "beleza"), ...l.filter((o) => o.categoria !== "beleza")] : l;
+  const validas = ordenar(itens.filter((o) => !vencida(o, hoje))), anteriores = ordenar(itens.filter((o) => vencida(o, hoje)));
   if (!validas.length) vazio.hidden = false;
   if (!itens.length) return;
   for (const o of validas) lista.append(cardOferta(o, false));
@@ -350,8 +343,7 @@ async function carregarCupons() {
 }
 
 registrar("visita");
-for (const [id, nome] of [["entrar-whatsapp", "clique_whatsapp"], ["abrir-telegram", "clique_telegram"], ["abrir-web", "clique_web"],
-    ["abrir-chrome", "clique_chrome"], ["abrir-app", "clique_app_direto"]]) {
+for (const [id, nome] of [["entrar-whatsapp", "clique_whatsapp"], ["abrir-chrome", "clique_chrome"]]) {
   document.getElementById(id).addEventListener("click", () => registrar(nome));
 }
 document.getElementById("ver-oferta").addEventListener("click", () => registrar("clique_oferta", new URLSearchParams(location.search).get("utm_content")));
