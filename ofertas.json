@@ -1,5 +1,85 @@
 [
   {
+    "titulo": "Corretivo Líquido Ruby Rose Stay Fix Alta Cobertura",
+    "antes": "25,99",
+    "agora": "13,89",
+    "off": "46%",
+    "imagem": "img/ofertas/177.jpg",
+    "link": "https://meli.la/1sRo6Rf",
+    "valido_ate": "2026-12-23",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Vestido Longo Babado com Fenda e Costas em Lastex",
+    "antes": "109,99",
+    "agora": "75,89",
+    "off": "31%",
+    "imagem": "img/ofertas/176.jpg",
+    "link": "https://meli.la/1Cm9edk",
+    "valido_ate": "2026-12-23",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Frigideira Cerâmica Antiaderente 24cm Indução",
+    "antes": "149,90",
+    "agora": "54,90",
+    "off": "63%",
+    "imagem": "img/ofertas/175.jpg",
+    "link": "https://meli.la/1LttrcX",
+    "valido_ate": "2026-12-23",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Modelador Taiff Curves 25mm Bivolt",
+    "antes": "376,72",
+    "agora": "192,34",
+    "off": "48%",
+    "imagem": "img/ofertas/174.jpg",
+    "link": "https://meli.la/2voL8kB",
+    "valido_ate": "2026-12-23",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Bolsa Feminina Pequena Transversal Preta",
+    "antes": "89,99",
+    "agora": "44,99",
+    "off": "50%",
+    "imagem": "img/ofertas/173.jpg",
+    "link": "https://meli.la/26HLf14",
+    "valido_ate": "2026-12-23",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Kit 6 Potes de Vidro Porta Temperos Hermético",
+    "antes": "74,67",
+    "agora": "39,57",
+    "off": "47%",
+    "imagem": "img/ofertas/172.jpg",
+    "link": "https://meli.la/235J96r",
+    "valido_ate": "2026-12-23",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Body Splash Natura Tododia Noites de Verão 200ml",
+    "antes": "96,90",
+    "agora": "48,45",
+    "off": "50%",
+    "imagem": "img/ofertas/171.jpg",
+    "link": "https://meli.la/1Hkbz2K",
+    "valido_ate": "2026-12-23",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Vestido Tubinho Curto Manga Longa Costas Nuas",
+    "antes": "89,90",
+    "agora": "37,00",
+    "off": "58%",
+    "imagem": "img/ofertas/170.jpg",
+    "link": "https://meli.la/1gNraZX",
+    "valido_ate": "2026-12-23",
+    "categoria": "moda"
+  },
+  {
     "titulo": "Cadeira de Praia Alumínio Alta Mor Preta",
     "antes": "110,00",
     "agora": "75,90",
@@ -38,55 +118,5 @@
     "link": "https://s.click.aliexpress.com/e/_c4SzfvCe",
     "valido_ate": "2026-12-23",
     "categoria": "beleza"
-  },
-  {
-    "titulo": "Protetor Solar Facial Hidrabene FPS 70 Toque Seco…",
-    "antes": "59,90",
-    "agora": "28,11",
-    "off": "53%",
-    "imagem": "img/ofertas/165.jpg",
-    "link": "https://meli.la/2tq8AMp",
-    "valido_ate": "2026-12-23",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Shampoo Wella Invigo Nutri Enrich Cabelos Secos 1 Litro",
-    "antes": "229,85",
-    "agora": "144,80",
-    "off": "37%",
-    "imagem": "img/ofertas/164.jpg",
-    "link": "https://meli.la/1CuUVuo",
-    "valido_ate": "2026-12-23",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Calça Jeans Flare Feminina Cintura Alta com Elastano",
-    "antes": "111,00",
-    "agora": "69,90",
-    "off": "37%",
-    "imagem": "img/ofertas/163.jpg",
-    "link": "https://meli.la/2PDUTR1",
-    "valido_ate": "2026-12-23",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Short Saia Jeans Feminino Cintura Alta com Lycra",
-    "antes": "89,90",
-    "agora": "47,00",
-    "off": "47%",
-    "imagem": "img/ofertas/162.jpg",
-    "link": "https://meli.la/2XJWWRR",
-    "valido_ate": "2026-12-23",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Conjunto de Panelas Antiaderente 10 Peças",
-    "antes": "299,00",
-    "agora": "184,99",
-    "off": "38%",
-    "imagem": "img/ofertas/161.jpg",
-    "link": "https://meli.la/1bYTWfF",
-    "valido_ate": "2026-12-23",
-    "categoria": "casa"
   }
 ]
