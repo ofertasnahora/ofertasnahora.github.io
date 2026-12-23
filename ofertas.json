@@ -1,5 +1,75 @@
 [
   {
+    "titulo": "Perfume Orientica Royal Amber 80ml",
+    "antes": "420,00",
+    "agora": "278,00",
+    "off": "33%",
+    "imagem": "img/ofertas/188.jpg",
+    "link": "https://meli.la/1Yt9H6B",
+    "valido_ate": "2026-12-23",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Tênis Moleca Napa Casual Feminino",
+    "antes": "109,99",
+    "agora": "55,02",
+    "off": "49%",
+    "imagem": "img/ofertas/187.jpg",
+    "link": "https://meli.la/2QVuMLu",
+    "valido_ate": "2026-12-23",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Jogo de Panelas Cerâmica Vitrex Indução 5 Peças (no Pix)",
+    "antes": "759,00",
+    "agora": "251,61",
+    "off": "66%",
+    "imagem": "img/ofertas/186.jpg",
+    "link": "https://meli.la/2kFcmzd",
+    "valido_ate": "2026-12-23",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Rasteirinha Moleca Tira Grossa",
+    "antes": "78,88",
+    "agora": "39,39",
+    "off": "50%",
+    "imagem": "img/ofertas/185.jpg",
+    "link": "https://meli.la/2HVqz4M",
+    "valido_ate": "2026-12-23",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Kit Clareador Facial Hidrabene 4 Itens",
+    "antes": "199,90",
+    "agora": "91,91",
+    "off": "54%",
+    "imagem": "img/ofertas/184.jpg",
+    "link": "https://meli.la/1gCPsru",
+    "valido_ate": "2026-12-23",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Tênis adidas Feminino Corrida e Caminhada",
+    "antes": "499,99",
+    "agora": "225,02",
+    "off": "54%",
+    "imagem": "img/ofertas/183.jpg",
+    "link": "https://meli.la/1FYanDw",
+    "valido_ate": "2026-12-23",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Kit Braé Stages Blonding Shampoo + Condicionador 250ml",
+    "antes": "127,82",
+    "agora": "59,90",
+    "off": "53%",
+    "imagem": "img/ofertas/182.jpg",
+    "link": "https://meli.la/2LQcsE4",
+    "valido_ate": "2026-12-23",
+    "categoria": "beleza"
+  },
+  {
     "titulo": "Kit Facial Kokeshi 3 Passos (com cupom na página)",
     "antes": "66,32",
     "agora": "56,32",
@@ -48,75 +118,5 @@
     "link": "https://meli.la/1LttrcX",
     "valido_ate": "2026-12-23",
     "categoria": "casa"
-  },
-  {
-    "titulo": "Modelador Taiff Curves 25mm Bivolt",
-    "antes": "376,72",
-    "agora": "192,34",
-    "off": "48%",
-    "imagem": "img/ofertas/174.jpg",
-    "link": "https://meli.la/2voL8kB",
-    "valido_ate": "2026-12-23",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Bolsa Feminina Pequena Transversal Preta",
-    "antes": "89,99",
-    "agora": "44,99",
-    "off": "50%",
-    "imagem": "img/ofertas/173.jpg",
-    "link": "https://meli.la/26HLf14",
-    "valido_ate": "2026-12-23",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Kit 6 Potes de Vidro Porta Temperos Hermético",
-    "antes": "74,67",
-    "agora": "39,57",
-    "off": "47%",
-    "imagem": "img/ofertas/172.jpg",
-    "link": "https://meli.la/235J96r",
-    "valido_ate": "2026-12-23",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Body Splash Natura Tododia Noites de Verão 200ml",
-    "antes": "96,90",
-    "agora": "48,45",
-    "off": "50%",
-    "imagem": "img/ofertas/171.jpg",
-    "link": "https://meli.la/1Hkbz2K",
-    "valido_ate": "2026-12-23",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Vestido Tubinho Curto Manga Longa Costas Nuas",
-    "antes": "89,90",
-    "agora": "37,00",
-    "off": "58%",
-    "imagem": "img/ofertas/170.jpg",
-    "link": "https://meli.la/1gNraZX",
-    "valido_ate": "2026-12-23",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Cadeira de Praia Alumínio Alta Mor Preta",
-    "antes": "110,00",
-    "agora": "75,90",
-    "off": "31%",
-    "imagem": "img/ofertas/169.jpg",
-    "link": "https://meli.la/1p8up1L",
-    "valido_ate": "2026-12-23",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Perfume Rabanne Olympéa Eau de Parfum 80ml",
-    "antes": "868,85",
-    "agora": "468,00",
-    "off": "46%",
-    "imagem": "img/ofertas/168.jpg",
-    "link": "https://meli.la/1USYrrC",
-    "valido_ate": "2026-12-23",
-    "categoria": "beleza"
   }
 ]
