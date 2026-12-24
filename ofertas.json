@@ -1,5 +1,95 @@
 [
   {
+    "titulo": "Protetor Solar Darrow Actine FPS 60 40g",
+    "antes": "78,99",
+    "agora": "54,87",
+    "off": "30%",
+    "imagem": "img/ofertas/205.jpg",
+    "link": "https://meli.la/26BpSmd",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Protetor com Cor 6.0 L'Oréal FPS 70 30g",
+    "antes": "70,76",
+    "agora": "47,77",
+    "off": "32%",
+    "imagem": "img/ofertas/204.jpg",
+    "link": "https://meli.la/1C4SL68",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Protetor La Roche-Posay Anthelios FPS 60 45ml",
+    "antes": "123,90",
+    "agora": "85,44",
+    "off": "31%",
+    "imagem": "img/ofertas/203.jpg",
+    "link": "https://meli.la/2eY6bwc",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Protetor Solar L'Oréal FPS 60 Matte 40g",
+    "antes": "66,62",
+    "agora": "44,74",
+    "off": "32%",
+    "imagem": "img/ofertas/202.jpg",
+    "link": "https://meli.la/297oYgb",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Protetor Solar Bastão FPS 60 Sallve 15g",
+    "antes": "79,90",
+    "agora": "48,90",
+    "off": "38%",
+    "imagem": "img/ofertas/201.jpg",
+    "link": "https://meli.la/1KL2fG8",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Protetor Solar Neostrata Minesol FPS 70 40g",
+    "antes": "122,99",
+    "agora": "63,06",
+    "off": "48%",
+    "imagem": "img/ofertas/200.jpg",
+    "link": "https://meli.la/1rrzSn3",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Escova Rotativa Mondial Golden Rose 1300W",
+    "antes": "249,00",
+    "agora": "159,00",
+    "off": "36%",
+    "imagem": "img/ofertas/199.jpg",
+    "link": "https://meli.la/1iYTm7S",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Perfume Natura Ilía Completa Deo Parfum 50ml",
+    "antes": "249,90",
+    "agora": "107,45",
+    "off": "57%",
+    "imagem": "img/ofertas/198.jpg",
+    "link": "https://meli.la/2wTWDGf",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Kit Amend Seca Sem Frizz + Acidificante",
+    "antes": "125,27",
+    "agora": "59,99",
+    "off": "52%",
+    "imagem": "img/ofertas/197.jpg",
+    "link": "https://meli.la/1BREZi5",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
     "titulo": "Detergente Lava-Louças em Pó Finish 1kg",
     "antes": "98,99",
     "agora": "40,66",
@@ -28,35 +118,5 @@
     "link": "https://meli.la/2zi4CcW",
     "valido_ate": "2026-12-24",
     "categoria": "moda"
-  },
-  {
-    "titulo": "Truss Finish Expert Protetor Térmico 200ml",
-    "antes": "179,99",
-    "agora": "114,59",
-    "off": "36%",
-    "imagem": "img/ofertas/193.jpg",
-    "link": "https://meli.la/1VL5vVs",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Varal de Chão Dobrável 3 Andares com Rodinha",
-    "antes": "139,90",
-    "agora": "65,70",
-    "off": "53%",
-    "imagem": "img/ofertas/192.jpg",
-    "link": "https://meli.la/2hY4Z7J",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Kit Popozuda Lisinha + Clarinha Sérum 30ml",
-    "antes": "197,99",
-    "agora": "71,07",
-    "off": "64%",
-    "imagem": "img/ofertas/191.jpg",
-    "link": "https://meli.la/2Ym6bJx",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
   }
 ]
