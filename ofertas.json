@@ -1,5 +1,65 @@
 [
   {
+    "titulo": "Espelho Oval de Corpo Inteiro 1,62m",
+    "antes": "569,00",
+    "agora": "316,19",
+    "off": "44%",
+    "imagem": "img/ofertas/229.jpg",
+    "link": "https://meli.la/2qiw4oL",
+    "valido_ate": "2026-12-24",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Kit 4 Potes de Vidro Herméticos 1040ml",
+    "antes": "99,80",
+    "agora": "65,86",
+    "off": "34%",
+    "imagem": "img/ofertas/228.jpg",
+    "link": "https://meli.la/1KKeoPK",
+    "valido_ate": "2026-12-24",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Maiô Feminino Praia Poliamida Premium",
+    "antes": "120,00",
+    "agora": "69,91",
+    "off": "41%",
+    "imagem": "img/ofertas/226.jpg",
+    "link": "https://meli.la/2ZepFBy",
+    "valido_ate": "2026-12-24",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Calça Jeans Feminina Skinny Cintura Alta",
+    "antes": "65,99",
+    "agora": "38,39",
+    "off": "41%",
+    "imagem": "img/ofertas/225.jpg",
+    "link": "https://meli.la/1fFgd7D",
+    "valido_ate": "2026-12-24",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Tênis adidas Questar 4 Feminino Corrida",
+    "antes": "599,99",
+    "agora": "383,99",
+    "off": "36%",
+    "imagem": "img/ofertas/224.jpg",
+    "link": "https://meli.la/2YopcDs",
+    "valido_ate": "2026-12-24",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Sérum Vitamina C Dermage Improve C 30 Biotic 15ml",
+    "antes": "249,56",
+    "agora": "132,99",
+    "off": "46%",
+    "imagem": "img/ofertas/223.jpg",
+    "link": "https://meli.la/2BWDCPr",
+    "valido_ate": "2026-12-24",
+    "categoria": "beleza"
+  },
+  {
     "titulo": "Kit Dupla Kokeshi Pele de Porcelana + Olhos de Gueixa",
     "antes": "56,90",
     "agora": "34,90",
@@ -58,65 +118,5 @@
     "link": "https://meli.la/2DmoDGQ",
     "valido_ate": "2026-12-24",
     "categoria": "casa"
-  },
-  {
-    "titulo": "Protetor Solar Darrow Actine FPS 60 40g",
-    "antes": "78,99",
-    "agora": "54,87",
-    "off": "30%",
-    "imagem": "img/ofertas/205.jpg",
-    "link": "https://meli.la/26BpSmd",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Protetor com Cor 6.0 L'Oréal FPS 70 30g",
-    "antes": "70,76",
-    "agora": "47,77",
-    "off": "32%",
-    "imagem": "img/ofertas/204.jpg",
-    "link": "https://meli.la/1C4SL68",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Protetor La Roche-Posay Anthelios FPS 60 45ml",
-    "antes": "123,90",
-    "agora": "85,44",
-    "off": "31%",
-    "imagem": "img/ofertas/203.jpg",
-    "link": "https://meli.la/2eY6bwc",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Protetor Solar L'Oréal FPS 60 Matte 40g",
-    "antes": "66,62",
-    "agora": "44,74",
-    "off": "32%",
-    "imagem": "img/ofertas/202.jpg",
-    "link": "https://meli.la/297oYgb",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Protetor Solar Bastão FPS 60 Sallve 15g",
-    "antes": "79,90",
-    "agora": "48,90",
-    "off": "38%",
-    "imagem": "img/ofertas/201.jpg",
-    "link": "https://meli.la/1KL2fG8",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Protetor Solar Neostrata Minesol FPS 70 40g",
-    "antes": "122,99",
-    "agora": "63,06",
-    "off": "48%",
-    "imagem": "img/ofertas/200.jpg",
-    "link": "https://meli.la/1rrzSn3",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
   }
 ]
