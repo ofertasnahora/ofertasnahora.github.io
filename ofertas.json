@@ -1,5 +1,55 @@
 [
   {
+    "titulo": "Piscina 1000 Litros Retangular",
+    "antes": "399,00",
+    "agora": "237,40",
+    "off": "40%",
+    "imagem": "img/ofertas/213.jpg",
+    "link": "https://meli.la/2vc2tHP",
+    "valido_ate": "2026-12-24",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Cadeira de Praia Dobrável em Aço LuvinCo",
+    "antes": "119,90",
+    "agora": "78,90",
+    "off": "34%",
+    "imagem": "img/ofertas/212.jpg",
+    "link": "https://meli.la/33kw9Nj",
+    "valido_ate": "2026-12-24",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Guarda-Sol Gigante 2,40m com Proteção UV",
+    "antes": "229,90",
+    "agora": "112,90",
+    "off": "50%",
+    "imagem": "img/ofertas/211.jpg",
+    "link": "https://meli.la/2fauJFA",
+    "valido_ate": "2026-12-24",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Caixa Térmica Mor 26 Litros com Alça",
+    "antes": "150,00",
+    "agora": "59,90",
+    "off": "60%",
+    "imagem": "img/ofertas/209.jpg",
+    "link": "https://meli.la/2ovHGA8",
+    "valido_ate": "2026-12-24",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Mochila Térmica Cooler até 18 Latas",
+    "antes": "78,90",
+    "agora": "46,90",
+    "off": "40%",
+    "imagem": "img/ofertas/207.jpg",
+    "link": "https://meli.la/2DmoDGQ",
+    "valido_ate": "2026-12-24",
+    "categoria": "casa"
+  },
+  {
     "titulo": "Protetor Solar Darrow Actine FPS 60 40g",
     "antes": "78,99",
     "agora": "54,87",
@@ -68,55 +118,5 @@
     "link": "https://meli.la/1iYTm7S",
     "valido_ate": "2026-12-24",
     "categoria": "beleza"
-  },
-  {
-    "titulo": "Perfume Natura Ilía Completa Deo Parfum 50ml",
-    "antes": "249,90",
-    "agora": "107,45",
-    "off": "57%",
-    "imagem": "img/ofertas/198.jpg",
-    "link": "https://meli.la/2wTWDGf",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Kit Amend Seca Sem Frizz + Acidificante",
-    "antes": "125,27",
-    "agora": "59,99",
-    "off": "52%",
-    "imagem": "img/ofertas/197.jpg",
-    "link": "https://meli.la/1BREZi5",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Detergente Lava-Louças em Pó Finish 1kg",
-    "antes": "98,99",
-    "agora": "40,66",
-    "off": "58%",
-    "imagem": "img/ofertas/196.jpg",
-    "link": "https://meli.la/24oB69D",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Secador de Cabelo Taiff Style Pro 2000W",
-    "antes": "460,71",
-    "agora": "232,00",
-    "off": "49%",
-    "imagem": "img/ofertas/195.jpg",
-    "link": "https://meli.la/2KCL61g",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Sandália Vizzano Feminina Casual Conforto",
-    "antes": "119,90",
-    "agora": "67,99",
-    "off": "43%",
-    "imagem": "img/ofertas/194.jpg",
-    "link": "https://meli.la/2zi4CcW",
-    "valido_ate": "2026-12-24",
-    "categoria": "moda"
   }
 ]
