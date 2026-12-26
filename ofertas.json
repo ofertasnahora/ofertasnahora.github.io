@@ -1,122 +1,42 @@
 [
   {
-    "titulo": "Espelho Oval de Corpo Inteiro 1,62m",
-    "antes": "569,00",
-    "agora": "316,19",
+    "titulo": "Kit 12 Toucas de Cetim Dupla Antifrizz",
+    "antes": "74,99",
+    "agora": "43,59",
+    "off": "41%",
+    "imagem": "img/ofertas/233.jpg",
+    "link": "https://meli.la/1D7badQ",
+    "valido_ate": "2026-12-26",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Creme Hidratante Nupill com Protetor Solar FPS 15 50g",
+    "antes": "35,65",
+    "agora": "19,79",
     "off": "44%",
-    "imagem": "img/ofertas/229.jpg",
-    "link": "https://meli.la/2qiw4oL",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Kit 4 Potes de Vidro Herméticos 1040ml",
-    "antes": "99,80",
-    "agora": "65,86",
-    "off": "34%",
-    "imagem": "img/ofertas/228.jpg",
-    "link": "https://meli.la/1KKeoPK",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Maiô Feminino Praia Poliamida Premium",
-    "antes": "120,00",
-    "agora": "69,91",
-    "off": "41%",
-    "imagem": "img/ofertas/226.jpg",
-    "link": "https://meli.la/2ZepFBy",
-    "valido_ate": "2026-12-24",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Calça Jeans Feminina Skinny Cintura Alta",
-    "antes": "65,99",
-    "agora": "38,39",
-    "off": "41%",
-    "imagem": "img/ofertas/225.jpg",
-    "link": "https://meli.la/1fFgd7D",
-    "valido_ate": "2026-12-24",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Tênis adidas Questar 4 Feminino Corrida",
-    "antes": "599,99",
-    "agora": "383,99",
-    "off": "36%",
-    "imagem": "img/ofertas/224.jpg",
-    "link": "https://meli.la/2YopcDs",
-    "valido_ate": "2026-12-24",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Sérum Vitamina C Dermage Improve C 30 Biotic 15ml",
-    "antes": "249,56",
-    "agora": "132,99",
-    "off": "46%",
-    "imagem": "img/ofertas/223.jpg",
-    "link": "https://meli.la/2BWDCPr",
-    "valido_ate": "2026-12-24",
+    "imagem": "img/ofertas/232.jpg",
+    "link": "https://meli.la/2dpKvdw",
+    "valido_ate": "2026-12-26",
     "categoria": "beleza"
   },
   {
-    "titulo": "Kit Dupla Kokeshi Pele de Porcelana + Olhos de Gueixa",
-    "antes": "56,90",
-    "agora": "34,90",
-    "off": "38%",
-    "imagem": "img/ofertas/214.jpg",
-    "link": "https://s.shopee.com.br/4VfOG4EPZI",
-    "valido_ate": "2026-12-24",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Piscina 1000 Litros Retangular",
+    "titulo": "Modeladora de Cachos Gokoco GD037 Preta",
     "antes": "399,00",
-    "agora": "237,40",
-    "off": "40%",
-    "imagem": "img/ofertas/213.jpg",
-    "link": "https://meli.la/2vc2tHP",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Cadeira de Praia Dobrável em Aço LuvinCo",
-    "antes": "119,90",
-    "agora": "78,90",
-    "off": "34%",
-    "imagem": "img/ofertas/212.jpg",
-    "link": "https://meli.la/33kw9Nj",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Guarda-Sol Gigante 2,40m com Proteção UV",
-    "antes": "229,90",
-    "agora": "112,90",
+    "agora": "199,00",
     "off": "50%",
-    "imagem": "img/ofertas/211.jpg",
-    "link": "https://meli.la/2fauJFA",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
+    "imagem": "img/ofertas/231.jpg",
+    "link": "https://meli.la/2MP12hz",
+    "valido_ate": "2026-12-26",
+    "categoria": "beleza"
   },
   {
-    "titulo": "Caixa Térmica Mor 26 Litros com Alça",
-    "antes": "150,00",
-    "agora": "59,90",
-    "off": "60%",
-    "imagem": "img/ofertas/209.jpg",
-    "link": "https://meli.la/2ovHGA8",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Mochila Térmica Cooler até 18 Latas",
-    "antes": "78,90",
-    "agora": "46,90",
-    "off": "40%",
-    "imagem": "img/ofertas/207.jpg",
-    "link": "https://meli.la/2DmoDGQ",
-    "valido_ate": "2026-12-24",
-    "categoria": "casa"
+    "titulo": "Chapinha Taiff Gloss Rosé Bivolt 230°C",
+    "antes": "475,24",
+    "agora": "218,90",
+    "off": "53%",
+    "imagem": "img/ofertas/230.jpg",
+    "link": "https://meli.la/28kgyfB",
+    "valido_ate": "2026-12-26",
+    "categoria": "beleza"
   }
 ]
