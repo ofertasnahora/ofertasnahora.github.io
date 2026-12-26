@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Ventilador de Coluna Arno Essential 6 Pás 40cm",
+    "antes": "459,00",
+    "agora": "339,00",
+    "off": "26%",
+    "imagem": "img/ofertas/278.jpg",
+    "link": "https://meli.la/1rUjMCy",
+    "valido_ate": "2026-12-26",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Ventilador de Coluna Arno X-Treme 7 Pás 40cm 150W 220V",
+    "antes": "584,99",
+    "agora": "399,00",
+    "off": "31%",
+    "imagem": "img/ofertas/277.jpg",
+    "link": "https://meli.la/1Qkv3TS",
+    "valido_ate": "2026-12-26",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Ventilador de Teto Ventisol Aires Inverter com Controle…",
+    "antes": "399,00",
+    "agora": "267,00",
+    "off": "33%",
+    "imagem": "img/ofertas/276.jpg",
+    "link": "https://meli.la/1YHqnb7",
+    "valido_ate": "2026-12-26",
+    "categoria": "casa"
+  },
+  {
     "titulo": "Ventilador de Teto 42\" com Luz LED, 5 Pás e Controle Remoto",
     "antes": "499,00",
     "agora": "242,49",
@@ -88,35 +118,5 @@
     "link": "https://meli.la/2djugP8",
     "valido_ate": "2026-12-26",
     "categoria": "beleza"
-  },
-  {
-    "titulo": "Truss Sérum Capilar Noturno Night Spa Nutri Infusion 250ml",
-    "antes": "179,99",
-    "agora": "105,30",
-    "off": "41%",
-    "imagem": "img/ofertas/247.jpg",
-    "link": "https://meli.la/2u9rFrt",
-    "valido_ate": "2026-12-26",
-    "categoria": "beleza"
-  },
-  {
-    "titulo": "Jogo de Panelas Tuut Ecoglide com Grill Indução 16 Peças",
-    "antes": "899,99",
-    "agora": "427,71",
-    "off": "52%",
-    "imagem": "img/ofertas/245.jpg",
-    "link": "https://meli.la/2MAZ7oU",
-    "valido_ate": "2026-12-26",
-    "categoria": "casa"
-  },
-  {
-    "titulo": "Kit 10 Sacos a Vácuo 50x60cm com Bomba",
-    "antes": "78,99",
-    "agora": "49,99",
-    "off": "36%",
-    "imagem": "img/ofertas/241.jpg",
-    "link": "https://meli.la/1rexMft",
-    "valido_ate": "2026-12-26",
-    "categoria": "casa"
   }
 ]
