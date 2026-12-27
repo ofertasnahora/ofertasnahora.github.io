@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Perfume Carolina Herrera Good Girl Eau de Parfum 150ml",
+    "antes": "1.099,90",
+    "agora": "640,14",
+    "off": "41%",
+    "imagem": "img/ofertas/304.jpg",
+    "link": "https://meli.la/257UtXR",
+    "valido_ate": "2026-12-27",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Sérum Facial Kokeshi 30ml Ácido Hialurônico e Retinol",
+    "antes": "81,49",
+    "agora": "40,00",
+    "off": "50%",
+    "imagem": "img/ofertas/303.jpg",
+    "link": "https://meli.la/2dxy77k",
+    "valido_ate": "2026-12-27",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Base Líquida Revlon ColorStay FPS 15 30ml",
+    "antes": "163,45",
+    "agora": "84,06",
+    "off": "48%",
+    "imagem": "img/ofertas/302.jpg",
+    "link": "https://meli.la/1X6CfTH",
+    "valido_ate": "2026-12-27",
+    "categoria": "beleza"
+  },
+  {
     "titulo": "Kit Haskell Supermáscara: Shampoo + Fluido Acidificante",
     "antes": "197,70",
     "agora": "114,99",
@@ -88,35 +118,5 @@
     "link": "https://meli.la/2UsMwh5",
     "valido_ate": "2026-12-27",
     "categoria": "beleza"
-  },
-  {
-    "titulo": "Tênis Feminino Olympikus Rush (no Pix)",
-    "antes": "329,99",
-    "agora": "200,44",
-    "off": "39%",
-    "imagem": "img/ofertas/291.jpg",
-    "link": "https://meli.la/2y1twZU",
-    "valido_ate": "2026-12-27",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Sandália Vizzano Flatform Dedo",
-    "antes": "174,95",
-    "agora": "104,11",
-    "off": "40%",
-    "imagem": "img/ofertas/289.jpg",
-    "link": "https://meli.la/2FxYysu",
-    "valido_ate": "2026-12-27",
-    "categoria": "moda"
-  },
-  {
-    "titulo": "Tênis Asics Gel Excite 11 Feminino",
-    "antes": "499,90",
-    "agora": "282,99",
-    "off": "43%",
-    "imagem": "img/ofertas/287.jpg",
-    "link": "https://meli.la/1xRPRcN",
-    "valido_ate": "2026-12-27",
-    "categoria": "moda"
   }
 ]
