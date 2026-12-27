@@ -1,11 +1,121 @@
 [
   {
-    "titulo": "Kit Haskell Cavalo Forte Shampoo + Condicionador + Máscara…",
-    "antes": "395,70",
-    "agora": "237,99",
+    "titulo": "Chinelo Havaianas Farm Paisagem Solar (no Pix)",
+    "antes": "99,90",
+    "agora": "57,59",
+    "off": "42%",
+    "imagem": "img/ofertas/294.jpg",
+    "link": "https://meli.la/2EpH27L",
+    "valido_ate": "2026-12-27",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Máscara Wella Invigo Nutri Enrich 500ml",
+    "antes": "258,85",
+    "agora": "168,70",
+    "off": "34%",
+    "imagem": "img/ofertas/293.jpg",
+    "link": "https://meli.la/2L7upNU",
+    "valido_ate": "2026-12-27",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Escova Modeladora GAMA Eleganza Plus Bivolt",
+    "antes": "199,00",
+    "agora": "119,90",
     "off": "39%",
-    "imagem": "img/ofertas/279.jpg",
-    "link": "https://meli.la/24WMyWj",
+    "imagem": "img/ofertas/292.jpg",
+    "link": "https://meli.la/2UsMwh5",
+    "valido_ate": "2026-12-27",
+    "categoria": "beleza"
+  },
+  {
+    "titulo": "Tênis Feminino Olympikus Rush (no Pix)",
+    "antes": "329,99",
+    "agora": "200,44",
+    "off": "39%",
+    "imagem": "img/ofertas/291.jpg",
+    "link": "https://meli.la/2y1twZU",
+    "valido_ate": "2026-12-27",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Sandália Vizzano Flatform Dedo",
+    "antes": "174,95",
+    "agora": "104,11",
+    "off": "40%",
+    "imagem": "img/ofertas/289.jpg",
+    "link": "https://meli.la/2FxYysu",
+    "valido_ate": "2026-12-27",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Tênis Asics Gel Excite 11 Feminino",
+    "antes": "499,90",
+    "agora": "282,99",
+    "off": "43%",
+    "imagem": "img/ofertas/287.jpg",
+    "link": "https://meli.la/1xRPRcN",
+    "valido_ate": "2026-12-27",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Caixa Térmica Termolar SUV 20 Litros",
+    "antes": "149,90",
+    "agora": "69,99",
+    "off": "53%",
+    "imagem": "img/ofertas/286.jpg",
+    "link": "https://meli.la/1KBDckM",
+    "valido_ate": "2026-12-27",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Chinelo Feminino Modare Ultraconforto",
+    "antes": "159,00",
+    "agora": "95,42",
+    "off": "39%",
+    "imagem": "img/ofertas/285.jpg",
+    "link": "https://meli.la/1HTpYci",
+    "valido_ate": "2026-12-27",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Jogo 6 Taças de Champanhe Cristal 180ml",
+    "antes": "118,99",
+    "agora": "69,99",
+    "off": "41%",
+    "imagem": "img/ofertas/284.jpg",
+    "link": "https://meli.la/1BE5g8G",
+    "valido_ate": "2026-12-27",
+    "categoria": "casa"
+  },
+  {
+    "titulo": "Saída de Praia Feminina",
+    "antes": "65,00",
+    "agora": "36,29",
+    "off": "44%",
+    "imagem": "img/ofertas/283.jpg",
+    "link": "https://meli.la/1Y1MCed",
+    "valido_ate": "2026-12-27",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Vestido Longo Feminino Ciganinha com Lastex",
+    "antes": "139,90",
+    "agora": "78,90",
+    "off": "43%",
+    "imagem": "img/ofertas/281.jpg",
+    "link": "https://meli.la/2YBsSVx",
+    "valido_ate": "2026-12-27",
+    "categoria": "moda"
+  },
+  {
+    "titulo": "Kit Truss Nutri Infusion Shampoo + Condicionador + Máscara",
+    "antes": "508,91",
+    "agora": "279,00",
+    "off": "45%",
+    "imagem": "img/ofertas/280.jpg",
+    "link": "https://meli.la/2QbmBWs",
     "valido_ate": "2026-12-27",
     "categoria": "beleza"
   }
