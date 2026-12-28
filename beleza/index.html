@@ -166,13 +166,21 @@ function registrar(evento, garantir) {
   } catch (e) {}
 }
 
+// Quem toca antes de a biblioteca da Meta carregar: o Lead vai direto, sem esperar por ela.
+function leadDireto(dados) {
+  const q = new URLSearchParams({ id: "1209300258323677", ev: "Lead", dl: location.href, rl: document.referrer, if: "false", ts: Date.now() });
+  for (const k in dados) q.set("cd[" + k + "]", dados[k]);
+  if (params.get("fbclid")) q.set("fbc", "fb.1." + Date.now() + "." + params.get("fbclid"));
+  fetch("https://www.facebook.com/tr/?" + q, { mode: "no-cors", credentials: "include", keepalive: true }).catch(() => {});
+}
+
 // Lead = toque no botão que leva ao grupo. No máximo um por carregamento da página.
 let leadEnviado = false;
 function aoEntrar(posicao) {
   if (leadEnviado) return;
   leadEnviado = true;
   try {
-    if (window.fbq) fbq("track", "Lead", {
+    const dados = {
       content_name: "grupo_beleza_whatsapp",
       content_category: "beleza",
       utm_source: utm("utm_source"),
@@ -181,7 +189,9 @@ function aoEntrar(posicao) {
       utm_content: utm("utm_content"),
       page_variant: "beleza_v1",
       button_position: posicao,
-    });
+    };
+    if (window.fbq && fbq.callMethod) fbq("track", "Lead", dados);
+    else leadDireto(dados);
   } catch (e) {}
   registrar("clique_whatsapp", true);
 }
