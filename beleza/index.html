@@ -127,20 +127,42 @@ function navegadorDe(userAgent) {
 }
 
 // Contagem anônima do funil: sem identificador, IP ou userAgent. Uma falha nunca atrapalha o clique.
-function registrar(evento) {
+// A chave vai na URL e o corpo vai sem tipo: assim o navegador manda um pedido só, sem a consulta prévia (CORS)
+// que pode se perder no Android quando o WhatsApp abria por cima da página.
+function enviar(corpo) {
+  return fetch(SUPABASE_URL + "/rest/v1/eventos_pagina?apikey=" + SUPABASE_ANON_KEY, {
+    method: "POST",
+    keepalive: true,
+    body: new Blob([corpo]),
+  }).then((r) => { if (!r.ok) throw new Error(r.status); });
+}
+
+// O toque que não chegou fica guardado e é mandado de novo quando a pessoa volta para a página.
+let pendente = null;
+let enviando = false, tentativas = 0;
+function mandarPendente() {
+  if (!pendente || enviando) return;
+  enviando = true;
+  enviar(pendente).then(() => { pendente = null; }).catch(() => {}).finally(() => {
+    enviando = false;
+    if (pendente && document.visibilityState === "visible" && ++tentativas < 4) setTimeout(mandarPendente, 2000);
+  });
+}
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") setTimeout(mandarPendente, 1500);
+});
+
+function registrar(evento, garantir) {
   try {
-    fetch(SUPABASE_URL + "/rest/v1/eventos_pagina", {
-      method: "POST",
-      headers: { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json", Prefer: "return=minimal" },
-      keepalive: true,
-      body: JSON.stringify({
-        evento: evento,
-        utm_campaign: utm("utm_campaign") || null,
-        utm_content: utm("utm_content") || null,
-        plataforma: plataformaDe(navigator.userAgent),
-        navegador: navegadorDe(navigator.userAgent),
-      }),
-    }).catch(() => {});
+    const corpo = JSON.stringify({
+      evento: evento,
+      utm_campaign: utm("utm_campaign") || null,
+      utm_content: utm("utm_content") || null,
+      plataforma: plataformaDe(navigator.userAgent),
+      navegador: navegadorDe(navigator.userAgent),
+    });
+    if (garantir) { pendente = corpo; mandarPendente(); }
+    else enviar(corpo).catch(() => {});
   } catch (e) {}
 }
 
@@ -161,7 +183,7 @@ function aoEntrar(posicao) {
       button_position: posicao,
     });
   } catch (e) {}
-  registrar("clique_whatsapp");
+  registrar("clique_whatsapp", true);
 }
 
 const botoes = document.querySelectorAll("[data-entrar]");
