@@ -213,6 +213,12 @@ if (/Android/.test(navigator.userAgent) && /Instagram|FBAN|FBAV|FB_IAB/.test(nav
   chrome.addEventListener("click", () => registrar("clique_chrome"));
 }
 registrar("visita");
+// Painel de teste, só com utm_content=qa_...
+if (utm("utm_content").startsWith("qa_")) {
+  const qa = document.createElement("script");
+  qa.src = "qa.js";
+  document.body.append(qa);
+}
 </script>
 </body>
 </html>
